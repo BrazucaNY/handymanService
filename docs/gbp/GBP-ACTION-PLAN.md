@@ -23,7 +23,7 @@ The original answers are strong, accurate, and careful. They are also 300-700 wo
 | Detailed disclaimers throughout | Keep the scope boundary in one short sentence, move detail to the website |
 | No local signal in many answers | Add town names only where the business genuinely serves them |
 | No next step | Every post ends with one CTA (Call, Book, or Message) |
-| Price questions answered with caveats | Never publish a universal price; explain what changes the quote and offer a flat-rate quote from photos |
+| Price questions answered with caveats | Never publish a universal price; explain what changes the quote and offer a custom estimate from photos |
 | Claims about insurance and credentials | Keep, but verify current documents and license numbers before publishing |
 | Long lists | Trim to 3-7 bullets so the post reads on a phone |
 
@@ -128,7 +128,7 @@ Not every answer belongs in a post. This map assigns the best GBP surface. Post 
 
 1. Hook in the first 80-100 characters. That is all that shows before "more".
 2. 3-7 short lines or bullets. No walls of text.
-3. One proof line: owner-operated, insured, flat-rate quote, direct with David.
+3. One proof line: owner-operated, insured, custom estimate, direct with David.
 4. One CTA line that matches the button: "Tap Call", "Tap Book", "Tap Message".
 5. Image: 1200x900 (4:3) or 1200x675 (16:9), JPG or PNG, real job photo.
 6. CTA button: Call for urgent and trust posts, Book for service posts, Learn more when linking to a service page.

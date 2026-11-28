@@ -24,13 +24,13 @@ Before you book a handyman in Westchester, ask these five questions:
 
 1. Have you done this exact repair or installation before?
 2. Who will actually do the work - the person quoting or someone else?
-3. Is the price flat-rate for a written scope, or an open hourly estimate?
+3. Is the price custom estimate for a written scope, or an open hourly estimate?
 4. Are materials, hardware, and cleanup included or extra?
 5. Is any part of the job outside your qualifications?
 
 A good handyman will answer all five without hesitation. Get the scope, price, exclusions, and payment terms in writing before the first visit.
 
-Here Handyman is owner-operated. You deal directly with David from the first message to the final walkthrough. Send photos and measurements for a flat-rate quote.
+Here Handyman is owner-operated. You deal directly with David from the first message to the final walkthrough. Send photos and measurements for a custom estimate.
 
 Tap Call to ask your questions.
 ```
@@ -49,7 +49,7 @@ How to get it quoted:
 - Send one wide photo plus a close-up of each issue
 - Add measurements and product links where you have them
 
-You will get a flat-rate quote for the agreed list, with materials and exclusions in writing.
+You will get a custom estimate for the agreed list, with materials and exclusions in writing.
 
 Here Handyman serves White Plains and communities across Westchester County. One visit, one point of contact, no call center.
 
@@ -71,7 +71,7 @@ Before drilling, a proper install checks the wall material, finds the studs or t
 
 Drywall, plaster, brick, and tile all need different hardware. Using the anchors that came in the box without checking the wall is how TVs end up on the floor.
 
-Send a photo of the wall, your TV size, and the mount model. You will get a clear scope and flat price, including whether in-wall cable routing is possible. Electrical work is referred to a licensed electrician.
+Send a photo of the wall, your TV size, and the mount model. You will get a clear scope and custom estimate, including whether in-wall cable routing is possible. Electrical work is referred to a licensed electrician.
 
 Here Handyman - TV mounting in White Plains and Westchester County.
 
@@ -118,7 +118,7 @@ What affects the price:
 
 Water damage should be fixed at the source first. Replacing drywall will not stop an active leak.
 
-Send wide and close-up photos with approximate measurements for a flat-rate quote. Here Handyman serves White Plains and Westchester County.
+Send wide and close-up photos with approximate measurements for a custom estimate. Here Handyman serves White Plains and Westchester County.
 
 Tap Book to get started.
 ```
@@ -140,7 +140,7 @@ Spots worth checking this week:
 - Backsplash joints
 - Around the kitchen sink
 
-Send photos of the joints for a flat-rate quote. Here Handyman serves White Plains and Westchester County.
+Send photos of the joints for a custom estimate. Here Handyman serves White Plains and Westchester County.
 
 Tap Book to schedule a caulking visit.
 ```
@@ -164,7 +164,7 @@ Common fixes:
 
 A prehung replacement, opening modification, structural repair, or fire-rated door is a different scope and may need a specialist. Send photos of the door, hinges, frame, and hardware plus rough dimensions.
 
-You will get a flat-rate quote for the agreed work, with exclusions in writing.
+You will get a custom estimate for the agreed work, with exclusions in writing.
 
 Here Handyman serves White Plains and Westchester County. Owner-operated, insured, and respectful of your home.
 
@@ -228,7 +228,7 @@ A safe install starts with checking the wall, the mirror mounting points, and wh
 
 Large or unusually heavy mirrors may need a second set of hands for safe lifting.
 
-Send the mirror dimensions, weight if known, a photo of the hardware, and a photo of the wall. You will get a flat-rate quote and a clear plan.
+Send the mirror dimensions, weight if known, a photo of the hardware, and a photo of the wall. You will get a custom estimate and a clear plan.
 
 Here Handyman serves White Plains and Westchester County.
 
@@ -275,7 +275,7 @@ Watch for peeling paint, soft wood, failed caulk, and gaps around exterior trim.
 
 Fall is a good time to catch these before winter.
 
-Here Handyman serves White Plains and Westchester County. Send photos for a flat-rate quote.
+Here Handyman serves White Plains and Westchester County. Send photos for a custom estimate.
 
 Tap Call to book an exterior touch-up visit.
 ```
@@ -302,7 +302,7 @@ Small updates a handyman can handle:
 
 Countertop replacement, new circuits, major plumbing changes, and structural work need licensed trades or a larger contractor.
 
-Send photos of the areas you want to update, plus product links if you have them. You will get a flat-rate quote for the agreed list.
+Send photos of the areas you want to update, plus product links if you have them. You will get a custom estimate for the agreed list.
 
 Here Handyman serves White Plains and Westchester County.
 
@@ -411,14 +411,14 @@ Tap Message to send your project details.
 
 ### Post 18 - Week 9, Thursday
 
-**Target questions:** 4, 38 | **Keyword:** flat-rate handyman pricing | **Button:** Call | **Image:** Written estimate next to tools
+**Target questions:** 4, 38 | **Keyword:** custom estimate handyman pricing | **Button:** Call | **Image:** Written estimate next to tools
 
 ```text
-Hourly or flat-rate? Ask before you book.
+Hourly or custom estimate? Ask before you book.
 
-An hourly estimate can leave you watching the clock. A flat-rate quote for a written scope tells you the price before work begins, and it puts the risk of normal job time on the professional.
+An hourly estimate can leave you watching the clock. A custom estimate for a written scope tells you the price before work begins, and it puts the risk of normal job time on the professional.
 
-Here Handyman quotes flat-rate for the agreed list of tasks whenever the scope can be confirmed from photos and details. If an unexpected condition changes the work, you hear about the options and any price adjustment before anything proceeds.
+Here Handyman quotes custom estimate for the agreed list of tasks whenever the scope can be confirmed from photos and details. If an unexpected condition changes the work, you hear about the options and any price adjustment before anything proceeds.
 
 What the quote should show:
 - Work included
@@ -429,7 +429,7 @@ What the quote should show:
 
 Serving White Plains and Westchester County.
 
-Tap Call to request a flat-rate quote.
+Tap Call to request a custom estimate.
 ```
 
 ---
@@ -536,7 +536,7 @@ From first message to finished job - what to expect:
 
 1. Inquiry: send the task list, photos, measurements, and product details
 2. Review: David asks follow-up questions if anything is unclear
-3. Estimate: you get the scope, flat price when quotable, materials, and exclusions
+3. Estimate: you get the scope, custom estimate when quotable, materials, and exclusions
 4. Scheduling: appointment window and access details confirmed
 5. Work: agreed repairs completed; changes discussed before proceeding
 6. Walkthrough: finished work reviewed and the area cleaned as agreed

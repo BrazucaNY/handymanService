@@ -14,7 +14,7 @@ Copy-paste ready. Character limits are noted. Validate before publishing:
 Target: under 750 characters, keyword-natural, no hype, no price promises.
 
 ```text
-Here Handyman is an owner-operated home repair and installation business serving White Plains and communities across Westchester County. David handles TV mounting, furniture assembly, drywall repair, door and trim fixes, shelving, caulking, painting touch-ups, and small repair lists. You get a flat-rate quote based on your photos and project details, with the scope, materials, and exclusions in writing before work begins. You deal directly with David from the first message to the final walkthrough. Fully insured, with applicable Westchester County home-improvement credentials. Work outside handyman scope is referred to the appropriate licensed trade.
+Here Handyman is an owner-operated home repair and installation business serving White Plains and communities across Westchester County. David handles TV mounting, furniture assembly, drywall repair, door and trim fixes, shelving, caulking, painting touch-ups, and small repair lists. You get a custom estimate based on your photos and project details, with the scope, materials, and exclusions in writing before work begins. You deal directly with David from the first message to the final walkthrough. Fully insured, with applicable Westchester County home-improvement credentials. Work outside handyman scope is referred to the appropriate licensed trade.
 ```
 
 ---
@@ -26,7 +26,7 @@ Add each one under Profile > Edit profile > Services. Keep the names plain and s
 ### 1. Handyman Repair Visit
 
 ```text
-One visit for a list of small repairs: sticking doors, loose shelves, hardware, trim, caulking, and touch-ups. Send each task with photos and measurements for a flat-rate quote. Serving White Plains and Westchester County. Owner-operated and insured.
+One visit for a list of small repairs: sticking doors, loose shelves, hardware, trim, caulking, and touch-ups. Send each task with photos and measurements for a custom estimate. Serving White Plains and Westchester County. Owner-operated and insured.
 ```
 
 ### 2. TV Mounting and Cable Management
@@ -38,7 +38,7 @@ Secure TV mounting on drywall, plaster, brick, or tile with the right bracket an
 ### 3. Furniture Assembly
 
 ```text
-Assembly for beds, dressers, desks, tables, cabinets, IKEA and Wayfair furniture, entertainment centers, and selected outdoor pieces. Wall anchoring for tall furniture when recommended and the wall allows. Send product links and box count for a flat-rate quote.
+Assembly for beds, dressers, desks, tables, cabinets, IKEA and Wayfair furniture, entertainment centers, and selected outdoor pieces. Wall anchoring for tall furniture when recommended and the wall allows. Send product links and box count for a custom estimate.
 ```
 
 ### 4. Drywall Repair and Patching
@@ -132,7 +132,7 @@ If the Q&A module is available in your dashboard, post these as questions and an
 ### Q1. Do you charge a call-out fee?
 
 ```text
-No call-out fee within the regular service area. For most jobs I quote flat-rate from photos, measurements, and a clear task list. If a project cannot be priced accurately without an on-site look, we discuss that before any visit. Scope, price, materials, and exclusions are confirmed in writing before work begins.
+No call-out fee within the regular service area. For most jobs I quote custom estimate from photos, measurements, and a clear task list. If a project cannot be priced accurately without an on-site look, we discuss that before any visit. Scope, price, materials, and exclusions are confirmed in writing before work begins.
 ```
 
 ### Q2. Are you licensed and insured?
@@ -186,7 +186,7 @@ Yes. The work area is protected where practical, and job-related packaging and d
 ### Q10. Can you do a list of small jobs in one visit?
 
 ```text
-Yes, that is one of the best uses of a handyman visit. Send each task separately with photos and measurements. Grouping small repairs saves a second trip and usually costs less than booking them one at a time. You get one flat-rate quote for the agreed list.
+Yes, that is one of the best uses of a handyman visit. Send each task separately with photos and measurements. Grouping small repairs saves a second trip and usually costs less than booking them one at a time. You get one custom estimate for the agreed list.
 ```
 
 ### Q11. Do you work with landlords and property managers?
