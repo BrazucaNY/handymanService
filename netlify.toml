@@ -8,10 +8,6 @@
 
 [[edge_functions]]
   function = "auth-guard"
-  path = "/timer*"
-
-[[edge_functions]]
-  function = "auth-guard"
   path = "/merge-photos*"
 
 [[edge_functions]]
@@ -45,6 +41,18 @@
   from = "/gallery"
   to = "/gallery.html"
   status = 200
+
+# /timer tracker page (accessible tool, noindex)
+[[redirects]]
+  from = "/timer"
+  to = "/timer.html"
+  status = 200
+
+[[redirects]]
+  from = "/timer/"
+  to = "/timer"
+  status = 301
+  force = true
 
 # /blog index (200 rewrite to /blog/index.html)
 [[redirects]]
@@ -544,7 +552,7 @@
 [[headers]]
   for = "/timer*"
   [headers.values]
-    X-Robots-Tag = "noindex, nofollow"
+    X-Robots-Tag = "noindex, nofollow, noarchive"
     Cache-Control = "no-cache, no-store, must-revalidate"
 
 # Security headers for scratch files
