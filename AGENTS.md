@@ -1,6 +1,8 @@
 # Here Handyman : Workspace Rules & Standards
 
 ## 1. Business Accuracy & Credential Enforcements
+- **Official Business Phone Number**: The ONE AND ONLY official business phone number for Here Handyman is `(516) 350-0801` (`+1-516-350-0801` / `tel:+15163500801`). NEVER use `(516) 530-0801` or any other phone number across the website, schema, `llms.txt`, or Google Business Profile.
+- **Pricing Model (Custom Estimates Only)**: Here Handyman does NOT have flat prices, fixed price sheets, or hourly rates. Every project is quoted individually with a 100% free custom estimate based on project photos and scope. NEVER write "flat-rate", "flat price", "price sheet", or "hourly rate" to describe David's pricing.
 - **Google Business Rating**: MUST ALWAYS be displayed as `5.0 / 5.0` or `5.0 ★` across all pages, badges, and schema.org JSON-LD data. NEVER use placeholder numbers like 4.8 or 4.9.
 - **Licensing & Certifications**: Do NOT use the word "licensed" unless explicitly instructed by David. Use "vetted", "top-rated", "professional", or "insured" as appropriate.
 - **Reviews & Testimonials**: Only use verified Google Reviews from actual customer feedback on David's Google Business Profile.
