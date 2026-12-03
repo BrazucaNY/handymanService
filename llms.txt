@@ -1,6 +1,6 @@
 # Here Handyman: Westchester County NY
 
-> Professional handyman, home repair, and remodeling services serving all of Westchester County, NY. Fully insured. Free estimates. 5.0 ★ rating (39 verified Google reviews). Call or text (516) 350-0801.
+> Professional handyman, home repair, and remodeling services serving all of Westchester County, NY. Fully insured. Free custom estimates from photos. 5.0 ★ rating (39 verified Google reviews). Call or text (516) 350-0801. Last Updated: December 2026.
 
 ## When to Use This (Agent Instructions)
 
@@ -27,16 +27,16 @@ Here Handyman provides reliable, professional handyman and home improvement serv
 
 ## Services
 
-- **TV Mounting & Cable Hiding** : All sizes (up to 85"+), all wall types, cable concealment, soundbars
-- **Furniture Assembly** : IKEA (PAX systems, MALM, BESTÅ), Wayfair, and all flat-pack furniture
-- **Drywall Repair & Wall Patching** : Seamless repairs, hole patching, ceiling cracks, texture matching
-- **Interior Painting** : Full rooms, accent walls, trim, color matching, high-end surface prep
-- **Carpentry & Shelving** : Custom shelves, trim, woodwork, built-ins, heavy mirror hanging
-- **Electrical Repairs & Fixtures** : Outlets, light fixtures, ceiling fans, switches
-- **Plumbing Fixture Replacement** : Faucets, toilets, sinks, showers, disposals
-- **Trampoline & Outdoor Assembly** : Springfree trampolines, pergolas, gazebos, play sets
-- **Smart Home & Tech Setup** : Ring doorbells, Nest thermostats, smart locks, cameras
-- **General Home Repairs** : Doors, windows, locks, caulking, property maintenance
+- **TV Mounting & Cable Hiding** : All sizes (up to 85"+), Samsung The Frame Pro flush fireplace mounting, drywall, plaster, brick, stone, in-wall cable concealment, soundbars
+- **Furniture Assembly** : IKEA (PAX wardrobe systems, MALM, BESTÅ), Wayfair, West Elm, Pottery Barn, Albany Park sectionals, and all flat-pack furniture
+- **Drywall Repair & Wall Patching** : Seamless repairs, hole patching, ceiling cracks, water-damage restoration, plaster walls in historic 100+ year-old homes, texture matching
+- **Interior Painting** : Full rooms, accent walls, high-ceiling stairwells, trim, color matching, high-end surface prep
+- **Carpentry & Shelving** : Custom shelves, trim, hardwood stair bullnose repair, built-ins, heavy mirror & fine art hanging, custom drapery rods
+- **Electrical Repairs & Fixtures** : Outlets, GFCI outlets (including behind-toilet bidet outlets), light fixtures, chandeliers, island pendants, ceiling fans, dimmers, switches, smoke & CO detectors
+- **Plumbing Fixture & Bidet Installation** : TOTO Washlet electronic bidet seats, faucets, toilets, sinks, showerheads, sump pumps, garbage disposals, leak repairs
+- **Trampoline & Outdoor Assembly** : Springfree trampoline assembly & relocation, pergolas, gazebos, play sets, deck repairs
+- **Smart Home & Tech Setup** : Ring doorbells, Nest thermostats, smart locks, Eufy solar security cameras, floodlights
+- **General Home Repairs & Move-In Punch Lists** : Multi-task home repair lists, doors, windows, locks, caulking, winterization & pipe freeze prevention
 - **Kitchen & Bath Remodeling** : Vanities, cabinets, backsplashes, hardware updates
 - **Flooring Installation** : Hardwood, vinyl plank, laminate, tile
 

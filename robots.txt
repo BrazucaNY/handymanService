@@ -49,16 +49,27 @@ Disallow: /merge-photos.html
 Allow: /
 
 User-agent: Googlebot-Image
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
 Allow: /
 
 User-agent: Google-Extended
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: AdsBot-Google
 Allow: /
 
 # ============================================
-# BING / MICROSOFT
+# BING / MICROSOFT (Powers ChatGPT Search)
 # ============================================
 User-agent: Bingbot
 Disallow: /login
@@ -82,91 +93,201 @@ Disallow: /merge-photos.html
 Allow: /
 
 User-agent: msnbot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
 Allow: /
 
 # ============================================
 # OPENAI / CHATGPT
 # ============================================
 User-agent: GPTBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: ChatGPT-User
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: OAI-SearchBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 # ============================================
 # ANTHROPIC / CLAUDE
 # ============================================
 User-agent: ClaudeBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: anthropic-ai
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: Claude-Web
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 # ============================================
-# PERPLEXITY
+# PERPLEXITY AI
 # ============================================
 User-agent: PerplexityBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
+Allow: /
+
+User-agent: Perplexity-User
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 # ============================================
 # META / FACEBOOK AI
 # ============================================
 User-agent: Meta-ExternalAgent
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: Meta-ExternalFetcher
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
 Allow: /
 
 User-agent: facebookexternalhit
 Allow: /
 
 # ============================================
-# APPLE
+# APPLE (Siri & Apple Intelligence)
 # ============================================
 User-agent: Applebot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 User-agent: Applebot-Extended
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 # ============================================
-# YOU.COM
-# ============================================
-User-agent: YouBot
-Allow: /
-
-# ============================================
-# COHERE AI
-# ============================================
-User-agent: cohere-ai
-Allow: /
-
-# ============================================
-# AMAZON / ALEXA
-# ============================================
-User-agent: Amazonbot
-Allow: /
-
-# ============================================
-# COMMON CRAWL (used by AI training datasets)
-# ============================================
-User-agent: CCBot
-Allow: /
-
-# ============================================
-# DUCKDUCKGO
+# DUCKDUCKGO / DUCKASSIST
 # ============================================
 User-agent: DuckDuckBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Allow: /
+
+User-agent: DuckAssistBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Disallow: /admin
+Disallow: /CRM
+Disallow: /scratch
 Allow: /
 
 # ============================================
-# YAHOO
+# OTHER AI & SEARCH ENGINES
 # ============================================
+User-agent: YouBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Allow: /
+
+User-agent: cohere-ai
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Allow: /
+
+User-agent: CCBot
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
+Allow: /
+
 User-agent: Slurp
+Disallow: /login
+Disallow: /dashboard
+Disallow: /timer
+Disallow: /merge-photos
 Allow: /

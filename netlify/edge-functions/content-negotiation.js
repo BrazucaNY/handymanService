@@ -1,3 +1,74 @@
+function htmlToCleanMarkdown(html, pageUrl) {
+  const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+  const descMatch =
+    html.match(/<meta[^>]*name=["']description["'][^>]*content=["']([^"']+)["'][^>]*>/i) ||
+    html.match(/<meta[^>]*content=["']([^"']+)["'][^>]*name=["']description["'][^>]*>/i);
+
+  const decode = (s) =>
+    (s || "")
+      .replace(/&amp;/g, "&")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&nbsp;/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+
+  const title = decode(titleMatch ? titleMatch[1] : "Here Handyman");
+  const desc = decode(descMatch ? descMatch[1] : "");
+
+  // Strip scripts, styles, nav, footer, svgs, noscript
+  let body = html.replace(/<head[\s\S]*?<\/head>/i, "");
+  body = body
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, " ")
+    .replace(/<svg[\s\S]*?<\/svg>/gi, " ")
+    .replace(/<nav[\s\S]*?<\/nav>/gi, " ")
+    .replace(/<footer[\s\S]*?<\/footer>/gi, " ")
+    .replace(/<!--[\s\S]*?-->/g, " ");
+
+  // Convert structural tags to markdown
+  body = body
+    .replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, (_, t) => `\n# ${decode(t.replace(/<[^>]+>/g, ""))}\n`)
+    .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/gi, (_, t) => `\n## ${decode(t.replace(/<[^>]+>/g, ""))}\n`)
+    .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, (_, t) => `\n### ${decode(t.replace(/<[^>]+>/g, ""))}\n`)
+    .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_, t) => `\n- ${decode(t.replace(/<[^>]+>/g, ""))}`)
+    .replace(/<p[^>]*>([\s\S]*?)<\/p>/gi, (_, t) => `\n${decode(t.replace(/<[^>]+>/g, ""))}\n`)
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<[^>]+>/g, " ");
+
+  const lines = body
+    .split("\n")
+    .map((l) => decode(l))
+    .filter((l) => l.length > 0);
+
+  // Deduplicate adjacent identical lines and keep concise
+  const cleaned = [];
+  for (const line of lines) {
+    if (cleaned[cleaned.length - 1] !== line) cleaned.push(line);
+  }
+
+  return [
+    `# ${title}`,
+    desc ? `\n> ${desc}` : "",
+    `\n**Canonical URL**: ${pageUrl}`,
+    `**Business**: Here Handyman | White Plains & Westchester County, NY | Call or Text: (516) 350-0801 | 5.0 ★ (39 Verified Google Reviews)`,
+    `**Pricing**: 100% Free Custom Estimates Based on Project Photos and Scope (No Hourly Rates, No Generic Price Sheets)`,
+    `\n---\n`,
+    cleaned.join("\n\n").slice(0, 14000),
+    `\n---\n`,
+    `## AI Knowledge Base & Direct Booking`,
+    `- Full AI Knowledge Base: https://www.herehandyman.com/llms-full.txt`,
+    `- Concise AI Index: https://www.herehandyman.com/llms.txt`,
+    `- Book Online: https://www.herehandyman.com/book`,
+    `- Call or Text Photos for a Free Custom Estimate: (516) 350-0801`
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
 export default async (request, context) => {
   const url = new URL(request.url);
 
@@ -7,10 +78,20 @@ export default async (request, context) => {
   }
 
   // 301 redirects for legacy URLs to eliminate Search Console 404 alerts
-  if (url.pathname === "/book-appointment" || url.pathname === "/book-appointment/" || url.pathname === "/book-appointment.html" || url.pathname === "/book-online" || url.pathname === "/book-online/") {
+  if (
+    url.pathname === "/book-appointment" ||
+    url.pathname === "/book-appointment/" ||
+    url.pathname === "/book-appointment.html" ||
+    url.pathname === "/book-online" ||
+    url.pathname === "/book-online/"
+  ) {
     return Response.redirect(new URL("/book", request.url), 301);
   }
-  if (url.pathname === "/our-services" || url.pathname === "/our-services/" || url.pathname === "/our-services.html") {
+  if (
+    url.pathname === "/our-services" ||
+    url.pathname === "/our-services/" ||
+    url.pathname === "/our-services.html"
+  ) {
     return Response.redirect(new URL("/services", request.url), 301);
   }
   if (url.pathname === "/contact-us" || url.pathname === "/contact-us/") {
@@ -19,19 +100,19 @@ export default async (request, context) => {
 
   const accept = request.headers.get("accept") || "";
 
-  // Exclude static assets and serverless functions (/.netlify/*)
+  // Exclude static assets, XML sitemaps, robots, and serverless functions
   if (
     url.pathname.startsWith("/.netlify") ||
-    /\.(png|jpg|jpeg|webp|gif|svg|ico|css|js|woff|woff2|ttf|eot)$/i.test(url.pathname)
+    /\.(png|jpg|jpeg|webp|gif|svg|ico|css|js|woff|woff2|ttf|eot|xml|txt|json)$/i.test(url.pathname)
   ) {
     return context.next();
   }
 
-  // Handle Accept: text/markdown negotiation (acceptmarkdown.com)
+  // Handle Accept: text/markdown negotiation for AI agents
   if (accept.includes("text/markdown")) {
     const res = await context.next();
 
-    // 01 Agent-friendly 404s: Return 404 status with Markdown guidance for missing pages
+    // Agent-friendly 404s with Markdown guidance
     if (res.status === 404) {
       const markdown404 = `# 404 - Page Not Found
 
@@ -59,20 +140,46 @@ Call or text: (516) 350-0801 | Email: info@herehandyman.com
       });
     }
 
-    // Serve llms.txt as markdown content for valid pages when Accept: text/markdown requested
-    try {
-      const llmsRes = await fetch(new URL("/llms.txt", request.url));
-      const llmsText = await llmsRes.text();
-      return new Response(llmsText, {
-        status: 200,
-        headers: {
-          "Content-Type": "text/markdown; charset=utf-8",
-          "Vary": "Accept, Accept-Encoding",
-          "Cache-Control": "public, max-age=3600, must-revalidate"
-        }
-      });
-    } catch (_err) {
-      // Fall through to default response on fetch error
+    // Never expose private paths via markdown negotiation
+    if (/^\/(login|dashboard|timer|merge-photos|admin|CRM|scratch)/i.test(url.pathname)) {
+      return res;
+    }
+
+    // Serve llms.txt directly on homepage /
+    if (url.pathname === "/" || url.pathname === "") {
+      try {
+        const llmsRes = await fetch(new URL("/llms.txt", request.url));
+        const llmsText = await llmsRes.text();
+        return new Response(llmsText, {
+          status: 200,
+          headers: {
+            "Content-Type": "text/markdown; charset=utf-8",
+            "Vary": "Accept, Accept-Encoding",
+            "Cache-Control": "public, max-age=3600, must-revalidate"
+          }
+        });
+      } catch (_err) {
+        // Fall through to HTML conversion below
+      }
+    }
+
+    // For all subpages (town pages, service pages, blog guides), convert THAT page's actual HTML to clean Markdown
+    const contentType = res.headers.get("content-type") || "";
+    if (res.status === 200 && contentType.includes("text/html")) {
+      try {
+        const html = await res.text();
+        const md = htmlToCleanMarkdown(html, `https://www.herehandyman.com${url.pathname}`);
+        return new Response(md, {
+          status: 200,
+          headers: {
+            "Content-Type": "text/markdown; charset=utf-8",
+            "Vary": "Accept, Accept-Encoding",
+            "Cache-Control": "public, max-age=3600, must-revalidate"
+          }
+        });
+      } catch (_err) {
+        // Fall through to normal response
+      }
     }
   }
 
