@@ -1,6 +1,21 @@
 [
   {
     "before": {
+      "src": "/assets/images/before-after/toto_washlet_bidet_gfci_outlet_westchester_before.webp",
+      "alt": "Standard toilet with wood seat and blank wall before TOTO Washlet bidet and GFCI outlet installation - Westchester County NY",
+      "width": 640,
+      "height": 858
+    },
+    "after": {
+      "src": "/assets/images/before-after/toto_washlet_bidet_gfci_outlet_westchester_after.webp",
+      "alt": "Installed TOTO Washlet electronic bidet seat with new white GFCI outlet cleanly mounted in drywall - Westchester County NY",
+      "width": 640,
+      "height": 858
+    },
+    "caption": "TOTO Washlet Electronic Bidet & New GFCI Outlet Installation - Westchester County, NY"
+  },
+  {
+    "before": {
       "src": "/assets/images/before-after/springfree_trampoline_relocation_assembly_chappaqua_before.webp",
       "alt": "Springfree trampoline labeled and mid-disassembly for residential moving at Westchester estate - Chappaqua NY",
       "width": 768,

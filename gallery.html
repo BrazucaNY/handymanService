@@ -279,11 +279,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       
       <!-- TOOLBAR FILTERS (TRADE ONLY) -->
       <div class="toolbar" style="display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap; margin-bottom:20px;">
-        <div class="filters" id="tradeFilters"><button data-trade="All Trades" class="on">All Trades</button><button data-trade="Commercial" >Commercial<small>1</small></button><button data-trade="Outdoor" >Outdoor<small>8</small></button><button data-trade="Assembly" >Assembly<small>19</small></button><button data-trade="Carpentry" >Carpentry<small>6</small></button><button data-trade="Exterior" >Exterior<small>6</small></button><button data-trade="Paint" >Paint<small>7</small></button><button data-trade="Plumbing" >Plumbing<small>5</small></button><button data-trade="Electrical" >Electrical<small>12</small></button><button data-trade="TV Mounting" >TV Mounting<small>7</small></button></div>
+        <div class="filters" id="tradeFilters"><button data-trade="All Trades" class="on">All Trades</button><button data-trade="Commercial" >Commercial<small>1</small></button><button data-trade="Outdoor" >Outdoor<small>8</small></button><button data-trade="Assembly" >Assembly<small>19</small></button><button data-trade="Carpentry" >Carpentry<small>6</small></button><button data-trade="Exterior" >Exterior<small>6</small></button><button data-trade="Paint" >Paint<small>7</small></button><button data-trade="Plumbing" >Plumbing<small>6</small></button><button data-trade="Electrical" >Electrical<small>12</small></button><button data-trade="TV Mounting" >TV Mounting<small>7</small></button></div>
         <input class="search" id="search" type="search" placeholder="Search town, job, or trade…" />
       </div>
 
-      <p class="count" id="count">Showing 89 projects</p>
+      <p class="count" id="count">Showing 90 projects</p>
       <div id="featured"><article class="featured">
         <div class="compare tall" data-compare>
         <img src="/assets/images/before-after/fireplace_tv_mount_built_ins_scarsdale_after.webp" alt="Luxury Fireplace TV Wall Mounting & In-Wall Wire Concealment after repair in Scarsdale, NY (10583)" draggable="false" decoding="async" loading="eager" width="600" height="450" />
@@ -328,6 +328,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </article></div>
       <p class="empty" id="empty" hidden>No jobs match your filter criteria. Try selecting another town or trade.</p>
       <div class="grid" id="grid">
+<article class="card">
+        <div class="compare" data-compare>
+          <img height="858" width="640" src="/assets/images/before-after/toto_washlet_bidet_gfci_outlet_westchester_after.webp" alt="Installed TOTO Washlet electronic bidet seat with new white GFCI outlet cleanly mounted in drywall in Westchester County, NY" draggable="false" decoding="async" loading="lazy" />
+          <div class="compare-before" style="width:50%"><img height="858" width="640" src="/assets/images/before-after/toto_washlet_bidet_gfci_outlet_westchester_before.webp" alt="Standard toilet with wood seat and blank wall before TOTO Washlet bidet and GFCI outlet installation in Westchester County, NY" draggable="false" decoding="async" loading="lazy" /></div>
+          <div class="compare-line" style="left:50%"><span class="compare-handle">‹ ›</span></div>
+          <span class="ba before">Before</span>
+          <span class="ba after">After</span>
+        </div>
+        <div class="card-body">
+          <div>
+            <span class="chip">Plumbing</span>
+            <span class="town-badge">📍 Westchester</span>
+          </div>
+          <h3>TOTO Washlet Electronic Bidet &amp; New GFCI Outlet Installation</h3>
+          <p class="place">Westchester County, NY</p>
+          <p>Upgraded standard wood toilet seat to a sleek TOTO Washlet electronic bidet seat with a clean new white GFCI outlet installation and tidy cord routing.</p>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
+            <a href="/plumbing-repairs" style="color:var(--muted); font-size:12px; font-weight:700; text-decoration:underline;">Service Info →</a>
+          </div>
+        </div>
+      </article>
 <article class="card">
         <div class="compare" data-compare>
           <img height="1024" width="768" src="/assets/images/before-after/commercial_ceiling_drywall_repair_scarsdale_after.webp" alt="Completed commercial ceiling drywall repair with seamless joint floating and slate grey paint match in Scarsdale, NY (10583)" draggable="false" decoding="async" loading="lazy" />
@@ -4612,6 +4633,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     const IMG = "/assets/images/before-after";
     
     const PROJECTS = [
+      { id:"toto-washlet-bidet-gfci-westchester", title:"TOTO Washlet Electronic Bidet & New GFCI Outlet Installation", town:"Westchester", place:"Westchester County, NY", desc:"Upgraded standard wood toilet seat to a sleek TOTO Washlet electronic bidet seat with a clean new white GFCI outlet installation and tidy cord routing.", tag:"Plumbing", serviceUrl:"/plumbing-repairs", before:IMG+"/toto_washlet_bidet_gfci_outlet_westchester_before.webp", after:IMG+"/toto_washlet_bidet_gfci_outlet_westchester_after.webp" },
       { id:"springfree-relocation-chappaqua", title:"Springfree Trampoline Relocation & Reassembly", town:"Chappaqua", place:"Chappaqua, NY (10514)", desc:"Two-property specialty move: careful estate disassembly, labeled hardware packing, safe transport, and precision springfree composite rod reassembly with enclosure netting tensioning.", tag:"Outdoor", serviceUrl:"/trampoline-outdoor-assembly", before:IMG+"/springfree_trampoline_relocation_assembly_chappaqua_before.webp", after:IMG+"/springfree_trampoline_relocation_assembly_chappaqua_after.webp" },
       { id:"fireplace-tv-mount-built-ins-scarsdale", title:"Luxury Fireplace TV Wall Mounting & In-Wall Wire Concealment", town:"Scarsdale", place:"Scarsdale, NY (10583)", desc:"Precision fireplace TV wall mounting centered between custom built-in bookshelves with 100% invisible in-wall cable concealment over black marble hearth.", tag:"TV Mounting", serviceUrl:"/tv-mounting", before:IMG+"/fireplace_tv_mount_built_ins_scarsdale_before.webp", after:IMG+"/fireplace_tv_mount_built_ins_scarsdale_after.webp" },
       { id:"utility-closet-insulation-sleepy-hollow", title:"Basement Utility Closet Thermal Insulation & Pipe Freeze Prevention", town:"Sleepy Hollow", place:"Sleepy Hollow, NY (10591)", desc:"Installed high-density rigid foam insulation panels against cold cinder block foundation walls and floor, and fully enclosed exposed copper plumbing lines and water filtration bypass with heavy-duty closed-cell pipe insulation sleeves to prevent winter pipe bursts.", tag:"Plumbing", serviceUrl:"/general-repairs", before:IMG+"/closet_insulation_prevent_frozen_pipes_sleepy_hollow_before.webp", after:IMG+"/closet_insulation_prevent_frozen_pipes_sleepy_hollow_after.webp" },
