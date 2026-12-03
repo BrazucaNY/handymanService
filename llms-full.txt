@@ -1,166 +1,324 @@
-# Here Handyman: Full AI Knowledge Base & Documentation
+<!-- Last updated: 2026-12-03 | Version: 2.0 -->
+# Here Handyman - Full AI Knowledge Base & Complete Site Reference
 
-> Complete, authoritative business reference for Here Handyman in Westchester County, New York. Designed for AI Search Engines, Large Language Models (LLMs), and Conversational Assistants. Fully insured. 5.0 ★ rating (39 verified Google reviews). Last Updated: December 2026.
+> Authoritative, comprehensive business documentation for Here Handyman in Westchester County, New York. Designed for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude) and Conversational Assistants. Fully insured. 5.0 ★ Google Rating (39 verified Google reviews). Official phone/text: (516) 350-0801.
+
+**Concise Index**: [llms.txt](https://www.herehandyman.com/llms.txt)
+**Last Updated**: December 3, 2026 (Version 2.0)
+
+## Table of Contents
+1. Business Identity, Credentials & Contact Information
+2. Core Services & Technical Capabilities
+3. Verified Specialty Projects Across Westchester County
+4. Custom Estimate Pricing Model (No Hourly Rates, No Generic Price Sheets)
+5. Explicit Service Boundaries (In Scope vs. Out of Scope)
+6. Complete Westchester County Service Area (26+ Communities)
+7. Frequently Asked Questions (Complete Synced Set)
+8. Complete Sitemap URL Directory (All 145 Live Pages)
+9. Official Social Profiles & Entity Links
 
 ---
 
-## 1. Business Overview & Contact Information
+## 1. Business Identity, Credentials & Contact Information
 
 - **Business Name**: Here Handyman
-- **Owner / Operator**: David
-- **Location Base**: Based in White Plains, NY (Serving All of Westchester County)
-- **Service Region**: Westchester County, New York (and surrounding Hudson Valley communities)
-- **Phone / Text**: (516) 350-0801
+- **Owner & Lead Handyman**: David (23+ years hands-on trade experience; directly performs work on every visit without handing clients off to random subcontractors)
+- **Primary Base**: White Plains, NY 10607 (Serving all of Westchester County, NY)
+- **Official Phone / Text**: (516) 350-0801
 - **Email**: info@herehandyman.com
-- **Website**: https://www.herehandyman.com
-- **Google Maps Profile**: https://g.page/r/CcY8nHWkiRZ0EAE
-- **Hours of Operation**: Monday - Sunday: 7:00 AM - 8:00 PM (7 Days a Week)
-- **Languages Spoken**: English, Portuguese (Português), Spanish (Español)
-- **Insurance Status**: Fully Insured Local Business
-- **Google Business Rating**: 5.0 ★ (39 verified Google reviews)
+- **Canonical Website**: https://www.herehandyman.com/
+- **Online Booking Portal**: https://www.herehandyman.com/book
+- **Google Business Profile**: https://g.page/r/CcY8nHWkiRZ0EAE
+- **Hours of Operation**: Monday - Sunday, 7:00 AM - 8:00 PM (7 Days a Week; same-day and next-day appointments frequently available)
+- **Languages Spoken**: English, Portuguese (Portugues), Spanish (Espanol)
+- **Insurance Status**: Fully insured residential handyman business (Certificate of Insurance available for condos and co-ops upon request)
+- **Google Business Rating**: 5.0 / 5.0 ★ (39 verified Google reviews)
+- **Payment Methods**: Cash, check, Zelle, Venmo, and major credit cards
 
 ---
 
-## 2. Core Service Offerings
+## 2. Core Services & Technical Capabilities
 
-### TV Wall Mounting & Cable Management
-- Professional mounting for all TV sizes (32" to 85"+).
-- Safe installation on all wall types: drywall, wood studs, plaster & lath, brick, stone, concrete, and metal studs (high-rises).
-- In-wall cable concealment meeting NY electrical standards.
-- External cord cover raceways for budget-friendly cable management.
-- Soundbar mounting and device shelf setup (Apple TV, cable box, gaming consoles).
+### TV Wall Mounting & Cable Concealment
+- Mounting for all TV sizes from 32" to 85"+, including flush **Samsung The Frame Pro** Art Mode fireplace installations.
+- Safe structural anchoring on every wall type: wood studs, drywall, historic plaster and lath, stone fireplaces, brick, concrete, and high-rise condo metal studs.
+- In-wall cable concealment where framing permits, paint-matched external raceways for masonry, soundbar mounting, and media shelf setup.
 
-### Furniture Assembly
-- Expert flat-pack assembly for IKEA, Wayfair, Amazon, West Elm, Pottery Barn, Article, and Crate & Barrel.
-- Specialized IKEA assembly: PAX wardrobe systems with sliding/hinged doors & drawers, MALM dressers, KALLAX shelving, NORDLI storage beds, and BESTÅ media units.
-- Apartment, condo, and co-op assembly in building restriction environments.
-- Outdoor furniture & patio set assembly.
+### Furniture & Flat-Pack Assembly
+- Expert assembly for IKEA (PAX wardrobe systems with sliding or hinged doors, MALM dressers, KALLAX, NORDLI beds, BESTA media units), Wayfair, Amazon, West Elm, Pottery Barn, Article, Crate & Barrel, and Albany Park modular sectionals.
+- Precision door leveling, torque checking, and child-safe wall anchoring in single-family homes, condos, and strict Westchester co-ops.
 
-### Drywall Repair & Wall Restoration
-- Invisible patching for small nail holes, doorknob punctures, ceiling cracks, and large drywall cutouts.
-- Texture matching: smooth, orange peel, knockdown, and skip trowel finishes.
-- Plaster wall repair for historic Westchester homes.
-- Water damage wall restoration and drywall replacing.
-- Final paint coat matching included with repair service.
+### Drywall Repair & Plaster Wall Restoration
+- Seamless patching for nail holes, doorknob punctures, ceiling cracks, recessed-light cutouts, and water-damage repairs (after active leaks are resolved).
+- Skilled plaster and lath patching for 100+ year-old historic Westchester homes, texture matching, priming, and color-matched touch-up painting.
 
-### Interior Painting
-- Residential interior painting for bedrooms, living rooms, kitchens, hallways, and trim.
-- High-end surface prep: patching, sanding, priming, and clean masking lines.
-- Low-VOC, pet-safe and child-safe paint application.
-- Accent wall painting and cabinet refinishing.
+### Interior Painting & Trim Finishing
+- Bedrooms, living rooms, accent walls, high-ceiling stairwells, crown molding, baseboards, and shiplap feature walls.
+- Thorough drop-cloth protection, sanding, caulking, priming, and low-VOC pet-safe/child-safe finishes.
 
-### Light Electrical & Fixture Services
-- Ceiling fan installation and light fixture replacement into existing junction boxes.
-- Swapping outlets, GFCI outlets, dimmers, and Decora light switches.
-- Under-cabinet LED lighting and ring motion floodlight installation.
-- Smart doorbell (Ring/Nest) and smart lock mounting.
+### Fixture-Level Plumbing & Electronic Bidet Installation
+- **TOTO Washlet electronic bidet seat** installation paired with clean dedicated GFCI outlet mounting behind the toilet, water supply tee connection, and leak testing.
+- Kitchen and bathroom faucet replacement, toilet replacement, showerhead swaps, garbage disposals, sump pump replacement, under-sink trap repairs, and precision tub/tile recaulking.
 
-### Fixture-Level Plumbing & Bidet Services
-- TOTO Washlet electronic bidet seat installation paired with clean dedicated GFCI outlet mounting behind the toilet.
-- Faucet, sink, and showerhead replacement.
-- Toilet replacement, supply line updates, and shut-off valve repairs.
-- Garbage disposal installation, sump pump swaps, and trap leak repairs.
+### Fixture-Level Electrical & Smart Home Installation
+- Dedicated GFCI outlets, Decora switches, dimmers, chandeliers, kitchen island pendant lights, bedside sconces, ceiling fans, and pre-dated 10-year smoke and carbon monoxide detectors into existing residential circuits/boxes.
+- Ring video doorbells, Nest smart thermostats, smart deadbolt locks, Eufy solar security cameras, and motion floodlights.
 
-### Verified Specialty Projects Across Westchester County
-- **Samsung The Frame Pro (75") Fireplace Mounting**: Flush stone/masonry mounting with completely concealed wiring and Art Mode setup.
-- **TOTO Washlet Electronic Bidet + Dedicated GFCI Outlet**: Clean drywall cut-in, GFCI power installation, water tee connection, and leak testing.
-- **Springfree Trampoline Relocation & Reassembly (Chappaqua)**: Full disassembly, hardware labeling, transport coordination, and precision net tensioning.
-- **Historic 100+ Year-Old Home Maintenance**: Multi-project repairs across plaster walls, settled framing, doors, and trim.
-- **New-Homeowner Move-In Punch Lists (Pelham, Scarsdale, White Plains)**: Grouping light fixtures, smoke detectors, locks, doors, windows, and mounting into one efficient visit.
+### Carpentry, Shelving, Mirrors & Drapery
+- Floating shelves, closet organizers, baseboard and door casing repair, hardwood oak stair bullnose restoration, door alignment and latch mortising, heavy ornate mirrors, fine art hanging, and multi-bay custom drapery rod mounting.
+
+### Trampoline, Outdoor & Seasonal Maintenance
+- Springfree, Skywalker, and Jumpflex trampoline assembly as well as two-property **Springfree trampoline relocation** (disassembly, labeled hardware packing, and reassembly with enclosure net tensioning).
+- Pergolas, gazebos, deck board repair and staining, gutter cleaning, pressure washing, holiday lighting, and utility-closet thermal insulation for winter pipe freeze prevention.
 
 ---
 
-## 3. Custom Estimate Pricing Model (No Hourly Rates, No Rigid Price Sheets)
+## 3. Verified Specialty Projects Across Westchester County
 
-Here Handyman does NOT charge by the hour and does NOT use generic one-size-fits-all price sheets. All work is priced on a custom, project-specific estimate basis with zero hidden fees, zero dispatch surcharges, and zero open-ended hourly meters:
-- **No Hourly Clocks**: Homeowners never have to worry about ticking hourly meters or drawn-out labor. You receive an upfront estimate before work begins.
-- **100% Free Upfront Estimates**: David evaluates each job's specific requirements (wall type, ceiling height, materials, and hardware) and provides a clear, personalized quote.
-- **Photo Estimates**: Homeowners can text photos of their project directly to (516) 350-0801 for a quick, accurate estimate.
-- **Fair & Transparent**: Upfront quotes include all labor and standard installation hardware. No surprise travel fees or dispatch fees across Westchester County.
-
----
-
-## 4. Explicit Service Boundaries & Scope Exclusions
-
-Here Handyman is a dedicated, insured residential handyman service. To ensure absolute compliance and customer safety, service boundaries are explicitly defined as follows:
-
-### What Is IN SCOPE (What We Do):
-- All standard residential handyman repairs, installations, assembly, and mounting.
-- Fixture-level plumbing swaps (faucets, toilets, bidets, garbage disposals, sink valves).
-- Fixture-level electrical swaps (light fixtures, ceiling fans, outlets, GFCI, switches into existing wiring).
-- Surface prep, drywall patching, interior/exterior trim painting, wainscoting, and crown molding.
-- Flat-pack furniture, trampoline, pergola, and outdoor play structure assembly.
-
-### What Is OUT OF SCOPE (Explicit Exclusions):
-- **Major Electrical**: No main panel replacements, no 100A to 200A service drop upgrades, no new whole-home circuit runs (requires a licensed master electrician).
-- **Major Plumbing & Gas**: No main sewer line excavations, no municipal water line taps, no natural gas or propane line work (requires a licensed master plumber).
-- **Structural Engineering**: No load-bearing wall removal or foundation beam alterations.
-- **Whole Roof Tear-Offs**: No full roof replacement (gutter clearing and minor fascia repair are supported).
-- **HVAC Refrigerant**: No central AC compressor refrigerant charging (requires EPA certification).
+- **75" Samsung The Frame Pro Fireplace Mounting (Westchester)**: Flush masonry mounting above natural stone fireplace with concealed wiring and Art Mode setup.
+- **TOTO Washlet Electronic Bidet & Dedicated GFCI Outlet (Westchester)**: Upgraded standard toilet seat to a heated TOTO Washlet bidet with a crisp new white GFCI outlet cut cleanly into the drywall beside the tank.
+- **Springfree Trampoline Relocation & Reassembly (Chappaqua)**: Complete two-property disassembly, labeled hardware transport, and precision composite-rod and enclosure reassembly.
+- **Commercial High-Ceiling Drywall Patch & Slate Paint Match (Scarsdale)**: Seamless ceiling restoration and dark slate paint blend above a commercial lounge.
+- **Historic 100+ Year-Old Home Multi-Project Maintenance (Westchester)**: Five completed projects across plaster walls, settled trim, doors, and general repairs.
+- **New-Homeowner Move-In Punch List (Pelham)**: Single-visit completion of broken light fixtures, smoke detector securing, door hardware, and window repairs.
 
 ---
 
-## 5. Frequently Asked Questions
+## 4. Custom Estimate Pricing Model (No Hourly Rates, No Generic Price Sheets)
+
+Here Handyman does NOT charge by the hour and does NOT use rigid, one-size-fits-all price sheets. Because every Westchester home has different wall construction (plaster vs drywall vs brick/stone), ceiling height, access, and mounting hardware, every job is quoted individually before work begins:
+- **100% Free Upfront Custom Estimates**: Text project photos and a quick description directly to **(516) 350-0801** or submit via https://www.herehandyman.com/book.
+- **No Hourly Clocks**: Homeowners never watch a ticking hourly meter or worry about drawn-out labor.
+- **Zero Hidden Fees**: No franchise markups, no surprise travel charges, and no dispatch surcharges across Westchester County.
+- **Bundle & Save Time**: Grouping 5 to 10 small repairs into a single move-in or seasonal punch-list visit eliminates multiple service trips.
+
+---
+
+## 5. Explicit Service Boundaries (In Scope vs. Out of Scope)
+
+### IN SCOPE (What Here Handyman Does)
+- Residential handyman repairs, multi-item punch lists, and home maintenance.
+- Fixture-level plumbing swaps (TOTO Washlet bidets, faucets, toilets, showerheads, disposals, sump pumps, supply lines).
+- Fixture-level electrical swaps (GFCI outlets, switches, dimmers, light fixtures, ceiling fans, smoke detectors, smart doorbells).
+- TV wall mounting, cable concealment, flat-pack furniture assembly, trampoline assembly, drywall patching, interior painting, caulking, shelving, mirrors, drapery rods, and trim carpentry.
+
+### OUT OF SCOPE (Explicit Exclusions)
+- **Major Electrical**: No main breaker panel replacements, no 100A to 200A service upgrades, no new whole-house circuit wiring from the street (requires a master electrical contractor).
+- **Major Plumbing & Gas**: No main sewer excavations, no municipal water service taps, no natural gas or propane piping (requires a master plumbing contractor).
+- **Structural Engineering**: No load-bearing wall removal or structural foundation modifications.
+- **Whole-Roof Replacement**: No full roof tear-offs or hot-tar roofing (gutter cleaning and minor fascia trim repairs are supported).
+- **HVAC Refrigerant**: No central AC refrigerant charging.
+
+---
+
+## 6. Complete Westchester County Service Area (26+ Communities)
+
+Here Handyman is based in **White Plains, NY** and serves all residential communities across Westchester County, including:
+- **Central Westchester**: White Plains, Scarsdale, Hartsdale, Greenburgh, Elmsford, Valhalla, Ardsley
+- **Sound Shore**: Rye, Harrison, Larchmont, Mamaroneck, New Rochelle, Pelham
+- **Rivertowns**: Tarrytown, Sleepy Hollow, Dobbs Ferry, Irvington, Briarcliff Manor, Ossining
+- **Northern Westchester**: Chappaqua, Bedford, Armonk
+- **Southern Westchester**: Bronxville, Eastchester, Yonkers, Mount Vernon
+
+---
+
+## 7. Frequently Asked Questions (Complete Synced Set)
+
+**Q: How quickly do you respond?**
+A: Usually within 1 to 3 hours during business hours (7:00 AM - 8:00 PM, 7 days a week). For urgent jobs, call or text (516) 350-0801.
 
 **Q: Is the estimate really free?**
-A: Yes. 100% free with no obligation. David provides a clear custom estimate based on your project photos and details before any work begins.
+A: Yes. 100% free with no obligation. David reviews your project photos and details and provides a clear custom estimate before any work begins.
 
-**Q: Does Here Handyman offer same-day service?**
-A: Yes, same-day and next-day appointments are frequently available for urgent repairs, TV mounting, and furniture assembly. Call or text (516) 350-0801 for immediate availability.
+**Q: How does pricing work?**
+A: Here Handyman does not charge hourly rates and does not use generic price sheets. Because every Westchester home is unique (wall type, plaster vs drywall vs masonry, ceiling height, hardware), every job receives a custom estimate based on project photos and scope. Text photos directly to (516) 350-0801 or book online at https://www.herehandyman.com/book.
+
+**Q: Do you offer same-day service?**
+A: Yes. Same-day and next-day appointments are frequently available for urgent repairs, TV mounting, and furniture assembly depending on the schedule.
+
+**Q: What areas do you serve?**
+A: All 26+ communities across Westchester County, NY: White Plains, Scarsdale, Yonkers, Rye, Bronxville, Chappaqua, Bedford, Armonk, Larchmont, Mamaroneck, Harrison, Tarrytown, Dobbs Ferry, Ardsley, Hartsdale, New Rochelle, Pelham, Eastchester, Ossining, Irvington, Briarcliff Manor, Sleepy Hollow, Mount Vernon, Greenburgh, Valhalla, and Elmsford.
+
+**Q: Is Here Handyman insured?**
+A: Yes. Here Handyman is fully insured for residential handyman work across single-family homes, condos, townhouses, and co-op buildings. A Certificate of Insurance (COI) is available upon request.
 
 **Q: Can Here Handyman assemble IKEA PAX wardrobes in Westchester co-ops?**
-A: Absolutely. David is highly experienced with complex IKEA PAX configurations and accustomed to working within strict co-op building rules, elevator schedules, and noise hours.
+A: Yes. David is experienced with complex IKEA PAX configurations and working within co-op building rules, elevator reservations, and quiet hours.
+
+**Q: Do you speak Spanish or Portuguese?**
+A: Yes. We serve Westchester homeowners fluently in English, Spanish (Espanol), and Portuguese (Portugues).
+
+**Q: What payment methods do you accept?**
+A: Cash, check, Zelle, Venmo, and major credit cards.
 
 ---
 
-## 6. Official Web Links & Sitemap
+## 8. Complete Sitemap URL Directory (All 145 Live Pages)
 
-- Homepage: https://www.herehandyman.com
-- Book Appointment: https://www.herehandyman.com/book
-- Services Overview: https://www.herehandyman.com/services
-- TV Mounting Service: https://www.herehandyman.com/tv-mounting
-- Furniture Assembly Service: https://www.herehandyman.com/furniture-assembly
-- Drywall Repair Service: https://www.herehandyman.com/drywall-repair
-- Interior Painting Service: https://www.herehandyman.com/interior-painting
-- Smart Home Installation: https://www.herehandyman.com/smart-home-installation
-- Plumbing Repairs Service: https://www.herehandyman.com/plumbing-repairs
-- White Plains Handyman: https://www.herehandyman.com/white-plains-handyman
-- Scarsdale Handyman: https://www.herehandyman.com/scarsdale-handyman
-- Yonkers Handyman: https://www.herehandyman.com/yonkers-handyman
-- Hartsdale Handyman: https://www.herehandyman.com/hartsdale-handyman
-- Tarrytown Handyman: https://www.herehandyman.com/tarrytown-handyman
-- Harrison Handyman: https://www.herehandyman.com/harrison-handyman
-- New Rochelle Handyman: https://www.herehandyman.com/new-rochelle-handyman
-- Dobbs Ferry Handyman: https://www.herehandyman.com/dobbs-ferry-handyman
-- Greenburgh Handyman: https://www.herehandyman.com/greenburgh-handyman
-- Ardsley Handyman: https://www.herehandyman.com/ardsley-handyman
-- Mamaroneck Handyman: https://www.herehandyman.com/mamaroneck-handyman
-- Rye Handyman: https://www.herehandyman.com/rye-handyman
-- Larchmont Handyman: https://www.herehandyman.com/larchmont-handyman
-- Ossining Handyman: https://www.herehandyman.com/ossining-handyman
-- Bronxville Handyman: https://www.herehandyman.com/bronxville-handyman
-- Pelham Handyman: https://www.herehandyman.com/pelham-handyman
-- Eastchester Handyman: https://www.herehandyman.com/eastchester-handyman
-- Irvington Handyman: https://www.herehandyman.com/irvington-handyman
-- Briarcliff Manor Handyman: https://www.herehandyman.com/briarcliff-manor-handyman
-- Sleepy Hollow Handyman: https://www.herehandyman.com/sleepy-hollow-handyman
-- Mount Vernon Handyman: https://www.herehandyman.com/mount-vernon-handyman
-- Valhalla Handyman: https://www.herehandyman.com/valhalla-handyman
-- Elmsford Handyman: https://www.herehandyman.com/elmsford-handyman
-- Chappaqua Handyman: https://www.herehandyman.com/chappaqua-handyman
-- Bedford Handyman: https://www.herehandyman.com/bedford-handyman
-- Armonk Handyman: https://www.herehandyman.com/armonk-handyman
-- Gutter Cleaning: https://www.herehandyman.com/gutter-cleaning
-- Pressure Washing: https://www.herehandyman.com/pressure-washing
-- Customer Reviews & Google Portal: https://www.herehandyman.com/reviews
+### Core Pages (11)
+- [Here Handyman | Premium Westchester County NY Handyman Services](https://www.herehandyman.com/): 5.0 ★ top-rated handyman in Westchester NY: Scarsdale, Chappaqua, Rye & Bedford. TV mounting, assembly, drywall & repairs....
+- [About Here Handyman | David - Westchester County NY](https://www.herehandyman.com/about): Meet David, owner of Here Handyman in Westchester County NY. 23+ years of hands-on craftsmanship in home repairs, assembly &...
+- [Book Handyman Online](https://www.herehandyman.com/book): Book David (5.0 ★ owner-operator). Free custom estimates, same-day scheduling & zero hidden fees across Westchester County NY....
+- [Contact Here Handyman | Westchester County, NY](https://www.herehandyman.com/contact): Contact Here Handyman for fast, reliable home repairs across Westchester County NY. Call/text (516) 350-0801 or request an upfront...
+- [Customer Reviews](https://www.herehandyman.com/reviews): Share your 5-star experience with Here Handyman on Google Business Profile. Read verified customer reviews from homeowners across...
+- [Handyman Services Hub | Westchester County NY](https://www.herehandyman.com/services): Handyman services in Westchester County NY. TV mounting, drywall repair, painting, plumbing & smart home setup. Call (516) 350-0801.
+- [Project Gallery & Before-After](https://www.herehandyman.com/gallery): Browse real before-and-after handyman project photos across Scarsdale, Chappaqua, Rye, Bronxville, Bedford & Westchester County NY.
+- [Privacy Policy](https://www.herehandyman.com/privacy-policy): Privacy Policy for Here Handyman. Learn how we collect, use, and protect your personal information, booking requests, and...
+- [Property Managers Handyman | Westchester NY](https://www.herehandyman.com/property-managers): Handyman services for property managers & landlords in Westchester County NY. Unit turnovers, rapid repairs & billing. Call (516)...
+- [Westchester Handyman Service Areas](https://www.herehandyman.com/service-areas): Professional handyman services across Westchester County NY including White Plains, Scarsdale, Yonkers, Tarrytown & Harrison. Call...
+- [Terms of Service](https://www.herehandyman.com/terms): Terms of Service for Here Handyman. Review service policies, upfront quote guidelines, booking terms, and guarantee across...
 
-### Social Media & Profiles
-- Instagram: https://www.instagram.com/herehandyman/
-- Facebook: https://www.facebook.com/profile.php?id=61578693421538
-- LinkedIn: https://www.linkedin.com/in/here-handyman-b202b2438/
-- YouTube: https://www.youtube.com/@herehandyman
-- X / Twitter: https://x.com/HereHandymanNY
+### Core Service Hubs (18)
+- [Bathroom Renovation & Vanity Install](https://www.herehandyman.com/bathroom-renovation): Bathroom remodeling, vanity installation, tile showers, floor tile & fixture upgrades in Westchester County NY. Waterproof...
+- [Custom Carpentry & Shelving Westchester NY](https://www.herehandyman.com/carpentry-shelving): Custom finish carpentry, built-in shelving, crown molding, baseboards & closet organizers in Westchester County NY. Call (516)...
+- [Door Repair & Installation Westchester](https://www.herehandyman.com/door-repair-installation): Professional door repair, interior & exterior door installation, pocket doors, sliding closet doors, hinges, frames &...
+- [Drywall & Ceiling Repair Westchester NY | 5.0 ★ Here Handyman](https://www.herehandyman.com/drywall-repair): 5.0 ★ Fast drywall & ceiling leak repair in Westchester NY. Seamless joint compound patching, water damage repair & paint matching....
+- [Electrical Repairs Westchester NY](https://www.herehandyman.com/electrical-repairs): Trusted electrical handyman in Westchester NY. Light fixture replacement, ceiling fans, outlets & GFCI upgrades. Upfront quotes....
+- [Vinyl Plank & Hardwood Flooring Westchester](https://www.herehandyman.com/flooring-installation): Luxury Vinyl Plank (LVP), laminate & tile flooring in Westchester NY. Subfloor leveling & trim moulding. Upfront quotes. Call (516)...
+- [Furniture Assembly Westchester NY | IKEA Expert](https://www.herehandyman.com/furniture-assembly): 5.0 ★ IKEA, Wayfair & Amazon furniture assembly in Westchester NY. Custom quotes in Scarsdale, Chappaqua & Rye. Call (516) 350-0801!
+- [General Home Repairs & Punch Lists](https://www.herehandyman.com/general-repairs): General home repairs, sticking doors, window latches, caulking & household punch lists in Westchester County NY. Clear your to-do...
+- [Gutter Cleaning & Guards Westchester NY](https://www.herehandyman.com/gutter-cleaning): Professional gutter cleaning and mesh guard installation in Westchester County NY. Prevent water damage & foundation leaks....
+- [Stair Handrail & Safety Railing Install NY | Handyman](https://www.herehandyman.com/handrail-installation): Expert stair handrail installation, interior & exterior railing repairs, bathroom safety grab bars & wall anchor mounting in...
+- [Interior Painting Westchester NY](https://www.herehandyman.com/interior-painting): Professional interior painting in Westchester NY. Rooms, accent walls, trim & cabinets. Upfront custom quotes across Scarsdale....
+- [Kitchen Remodeling & Cabinets Westchester NY](https://www.herehandyman.com/kitchen-remodeling): Kitchen remodeling, cabinet installation, backsplash tile, countertop updates & hardware in Westchester NY. One point of contact....
+- [Light Fixture & Ceiling Fan Install](https://www.herehandyman.com/lighting-fixture-installation): Expert light fixture replacement, ceiling fan installation, smoke & carbon monoxide detector installs, dimmer switches & smart...
+- [Plumbing Repair Services Westchester NY](https://www.herehandyman.com/plumbing-repairs): Handyman plumbing repairs in Westchester County NY. Faucet replacement, toilet valve fixes, disposals & leak repairs. Call (516)...
+- [Pressure & Power Washing Westchester NY](https://www.herehandyman.com/pressure-washing): Professional pressure washing & patio cleaning in Westchester County NY. Decks, driveways, siding & walkways. Upfront quotes....
+- [Smart Home Setup Westchester NY](https://www.herehandyman.com/smart-home-installation): Smart home installation in Westchester County NY. Ring doorbells, Nest thermostats, smart locks & security cameras. Call (516)...
+- [Trampoline & Outdoor Assembly Westchester NY](https://www.herehandyman.com/trampoline-outdoor-assembly): Expert outdoor trampoline, pergola, gazebo & wooden playset assembly in Westchester NY. Safety ground anchoring & packaging...
+- [TV Mounting Services Westchester NY](https://www.herehandyman.com/tv-mounting): Professional TV mounting in Westchester County NY. In-wall wire concealment, fireplace mounting & soundbar setup. Call (516) 350-0801.
+
+### Westchester Town Hubs (26)
+- [Ardsley NY Handyman Services](https://www.herehandyman.com/ardsley-handyman): Ardsley handyman for 1950s-60s split-levels & Cape Cods. Drywall, carpentry, furniture assembly on the Saw Mill River corridor....
+- [Handyman Services Armonk NY](https://www.herehandyman.com/armonk-handyman): 5.0 ★ Rated Handyman in Armonk NY (10504). TV mounting, outdoor gazebo assembly, drywall repair & custom home repairs. Call/Text...
+- [Handyman Bedford NY | Estate & Home Repairs](https://www.herehandyman.com/bedford-handyman): 5.0 ★ Handyman in Bedford NY (10506). Estate punch lists, drywall repair, drapery hanging, deck care & furniture assembly. Call...
+- [Briarcliff Manor NY Handyman | Home Repairs](https://www.herehandyman.com/briarcliff-manor-handyman): 5.0 ★ Handyman in Briarcliff Manor NY. Expert home repairs, furniture assembly, door fixes & drywall patching. Upfront quotes. Call...
+- [Bronxville NY Handyman Services](https://www.herehandyman.com/bronxville-handyman): Bronxville handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Bronxville...
+- [Handyman Chappaqua NY | Punch Lists & Repairs](https://www.herehandyman.com/chappaqua-handyman): 5.0 ★ Handyman in Chappaqua NY (10514). Punch lists, drywall repair, furniture assembly, drapery hanging & repairs. Call/text (516)...
+- [Dobbs Ferry NY Handyman Services](https://www.herehandyman.com/dobbs-ferry-handyman): 5.0 ★ Rated Dobbs Ferry NY handyman for Victorian & Craftsman riverfront homes. Plaster repair, carpentry & TV mounting. Call/Text...
+- [Eastchester NY Handyman Services](https://www.herehandyman.com/eastchester-handyman): 5.0 ★ Handyman services in Eastchester NY. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance....
+- [Elmsford NY Handyman Services](https://www.herehandyman.com/elmsford-handyman): Elmsford handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Elmsford NY....
+- [Greenburgh NY Handyman Services](https://www.herehandyman.com/greenburgh-handyman): Greenburgh handyman for ranch homes & split-levels. Drywall repair, painting, carpentry in Edgemont, Fairview & Ardsley-on-Hudson....
+- [Harrison NY Handyman Services](https://www.herehandyman.com/harrison-handyman): Harrison & Purchase handyman for large homes. Smart home setup, 75-85 inch TV mounting, furniture assembly. Call (516) 350-0801.
+- [Hartsdale NY Handyman Services](https://www.herehandyman.com/hartsdale-handyman): Hartsdale handyman for apartments, co-ops & homes on the Central Avenue corridor.
+- [Irvington NY Handyman Services](https://www.herehandyman.com/irvington-handyman): Irvington handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Irvington NY....
+- [Larchmont NY Handyman Services](https://www.herehandyman.com/larchmont-handyman): Larchmont handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Larchmont NY....
+- [Mamaroneck NY Handyman Services](https://www.herehandyman.com/mamaroneck-handyman): Mamaroneck handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Mamaroneck...
+- [Mount Vernon NY Handyman Services](https://www.herehandyman.com/mount-vernon-handyman): Mount Vernon handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Mount...
+- [New Rochelle Handyman Services | Trusted Local Repairs](https://www.herehandyman.com/new-rochelle-handyman): 5.0 ★ Top-Rated New Rochelle Handyman. Downtown high-rise condos & historic waterfront homes: TV mounting, furniture assembly,...
+- [Ossining NY Handyman Services](https://www.herehandyman.com/ossining-handyman): Ossining handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Ossining NY....
+- [Pelham NY Handyman Services](https://www.herehandyman.com/pelham-handyman): Pelham handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Pelham NY. Call...
+- [Rye NY Handyman Services](https://www.herehandyman.com/rye-handyman): Rye handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Rye NY. Call (516)...
+- [Scarsdale Handyman Services | Luxury Estate Repairs & Upfront Pricing](https://www.herehandyman.com/scarsdale-handyman): 5.0 ★ Rated Scarsdale Handyman. White-glove repairs for historic Tudors & estates: ceiling drywall patching, custom furniture...
+- [Sleepy Hollow NY Handyman Services](https://www.herehandyman.com/sleepy-hollow-handyman): Sleepy Hollow handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Sleepy...
+- [Tarrytown NY Handyman Services | Historic & Modern Home Repairs](https://www.herehandyman.com/tarrytown-handyman): 5.0 ★ Rated Tarrytown Handyman for Victorian & Colonial homes near Sleepy Hollow. Plaster crack repair, carpentry, plumbing fixes &...
+- [Valhalla NY Handyman Services](https://www.herehandyman.com/valhalla-handyman): Valhalla handyman services. Drywall repair, interior painting, furniture assembly, TV mounting & home maintenance in Valhalla NY....
+- [White Plains Handyman Services | Upfront Pricing & Same-Day](https://www.herehandyman.com/white-plains-handyman): 5.0 ★ Top-Rated White Plains Handyman. Downtown condos & Gedney Farms: furniture assembly, TV wall mounting, drywall repair & home...
+- [Yonkers NY Handyman Services](https://www.herehandyman.com/yonkers-handyman): Dependable handyman in Yonkers NY. Home repairs, TV mounting, drywall patching, painting & plumbing fixtures. Call (516) 350-0801.
+
+### Local Service x City Landing Pages (75)
+- [Deck Repair Scarsdale NY | Wood & Composite Repair](https://www.herehandyman.com/deck-repair-scarsdale): 5.0 ★ Deck repair & restoration in Scarsdale NY (10583). Rot repair, board replacement, railing stabilization & staining. Call...
+- [Drywall Repair Eastchester NY](https://www.herehandyman.com/drywall-repair-eastchester): Professional drywall repair services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Drywall Repair Mamaroneck NY](https://www.herehandyman.com/drywall-repair-mamaroneck): Professional drywall repair services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Drywall Repair Mount Vernon NY](https://www.herehandyman.com/drywall-repair-mount-vernon): Professional drywall repair services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Drywall Repair New Rochelle NY](https://www.herehandyman.com/drywall-repair-new-rochelle): Professional drywall repair services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Drywall Repair Rye NY](https://www.herehandyman.com/drywall-repair-rye): Professional drywall repair services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Drywall & Ceiling Repair Scarsdale NY | Seamless Patching](https://www.herehandyman.com/drywall-repair-scarsdale): 5.0 ★ Drywall & ceiling repair in Scarsdale NY (10583). Level-5 smooth wall patching, water leak ceiling repair & paint texture...
+- [Drywall Repair White Plains NY | Patching](https://www.herehandyman.com/drywall-repair-white-plains): 5.0 ★ Rated drywall patching & hole repair in White Plains NY. Prompt wall fixes, ceiling repairs & texture matching. Call/Text...
+- [Drywall Repair Yonkers NY](https://www.herehandyman.com/drywall-repair-yonkers): Professional drywall repair services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Eastchester NY](https://www.herehandyman.com/electrical-repairs-eastchester): Professional electrical repairs services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Mamaroneck NY](https://www.herehandyman.com/electrical-repairs-mamaroneck): Professional electrical repairs services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Mount Vernon NY](https://www.herehandyman.com/electrical-repairs-mount-vernon): Professional electrical repairs services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs New Rochelle NY](https://www.herehandyman.com/electrical-repairs-new-rochelle): Professional electrical repairs services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Rye NY](https://www.herehandyman.com/electrical-repairs-rye): Professional electrical repairs services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Scarsdale NY](https://www.herehandyman.com/electrical-repairs-scarsdale): Professional electrical repairs services in Scarsdale NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs White Plains NY](https://www.herehandyman.com/electrical-repairs-white-plains): Professional electrical repairs services in White Plains NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Electrical Repairs Yonkers NY](https://www.herehandyman.com/electrical-repairs-yonkers): Professional electrical repairs services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Eastchester NY](https://www.herehandyman.com/furniture-assembly-eastchester): Professional furniture assembly services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Mamaroneck NY](https://www.herehandyman.com/furniture-assembly-mamaroneck): Professional furniture assembly services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Mount Vernon NY](https://www.herehandyman.com/furniture-assembly-mount-vernon): Professional furniture assembly services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly New Rochelle NY](https://www.herehandyman.com/furniture-assembly-new-rochelle): Professional furniture assembly services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Rye NY](https://www.herehandyman.com/furniture-assembly-rye): Professional furniture assembly services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Scarsdale NY](https://www.herehandyman.com/furniture-assembly-scarsdale): Professional furniture assembly services in Scarsdale NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly White Plains NY](https://www.herehandyman.com/furniture-assembly-white-plains): Professional furniture assembly services in White Plains NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Furniture Assembly Yonkers NY](https://www.herehandyman.com/furniture-assembly-yonkers): Professional furniture assembly services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Eastchester NY](https://www.herehandyman.com/general-repairs-eastchester): Professional general repairs services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Mamaroneck NY](https://www.herehandyman.com/general-repairs-mamaroneck): Professional general repairs services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Mount Vernon NY](https://www.herehandyman.com/general-repairs-mount-vernon): Professional general repairs services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs New Rochelle NY](https://www.herehandyman.com/general-repairs-new-rochelle): Professional general repairs services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Rye NY](https://www.herehandyman.com/general-repairs-rye): Professional general repairs services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Scarsdale NY](https://www.herehandyman.com/general-repairs-scarsdale): Professional general repairs services in Scarsdale NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs White Plains NY](https://www.herehandyman.com/general-repairs-white-plains): Professional general repairs services in White Plains NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [General Repairs Yonkers NY](https://www.herehandyman.com/general-repairs-yonkers): Professional general repairs services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Interior Painting Eastchester NY](https://www.herehandyman.com/interior-painting-eastchester): Flawless interior painting in Eastchester NY (Garth Rd, Waverly). Sharp trim lines, smooth wall prep, cabinet refreshing & low-VOC...
+- [Interior Painting Mamaroneck NY](https://www.herehandyman.com/interior-painting-mamaroneck): Professional interior painting in Mamaroneck NY (Orienta, Harbor Island). Detailed wall patching, smooth trim & durable low-VOC...
+- [Interior Painting Mount Vernon NY](https://www.herehandyman.com/interior-painting-mount-vernon): Top interior painting in Mount Vernon NY (Fleetwood, Chester Hill). Level-5 drywall patching, clean trim lines & room...
+- [Interior Painting New Rochelle NY](https://www.herehandyman.com/interior-painting-new-rochelle): Fine interior painting in New Rochelle NY (North Ave, Echo Bay, Beechmont). Pre-war plaster restoration, modern apartment...
+- [Interior Painting Rye NY](https://www.herehandyman.com/interior-painting-rye): Luxury interior painting in Rye NY (Milton Point, Greenhaven). Detailed architectural trim, millwork, ceilings & low-VOC paints....
+- [Interior Painting Scarsdale NY](https://www.herehandyman.com/interior-painting-scarsdale): Fine interior painting in Scarsdale NY (Fox Meadow, Greenacres). Plaster repairs, crown molding prep, smooth designer color coats....
+- [Interior Painting White Plains NY](https://www.herehandyman.com/interior-painting-white-plains): Professional interior painting in White Plains NY (Downtown, Gedney). Wall patching, trim, baseboards & premium Benjamin Moore...
+- [Interior Painting Yonkers NY](https://www.herehandyman.com/interior-painting-yonkers): Precision interior painting in Yonkers NY (Ridge Hill, Ludlow). Clean edging, drywall repairs, door & trim painting. Free quote:...
+- [Kitchen Remodeling Eastchester NY](https://www.herehandyman.com/kitchen-remodeling-eastchester): Professional kitchen remodeling services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling Mamaroneck NY](https://www.herehandyman.com/kitchen-remodeling-mamaroneck): Professional kitchen remodeling services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling Mount Vernon NY](https://www.herehandyman.com/kitchen-remodeling-mount-vernon): Professional kitchen remodeling services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling New Rochelle NY](https://www.herehandyman.com/kitchen-remodeling-new-rochelle): Professional kitchen remodeling services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling Rye NY](https://www.herehandyman.com/kitchen-remodeling-rye): Professional kitchen remodeling services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling Scarsdale NY](https://www.herehandyman.com/kitchen-remodeling-scarsdale): Professional kitchen remodeling services in Scarsdale NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling White Plains NY](https://www.herehandyman.com/kitchen-remodeling-white-plains): Professional kitchen remodeling services in White Plains NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Kitchen Remodeling Yonkers NY](https://www.herehandyman.com/kitchen-remodeling-yonkers): Professional kitchen remodeling services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Eastchester NY](https://www.herehandyman.com/plumbing-repairs-eastchester): Professional plumbing repairs services in Eastchester NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Mamaroneck NY](https://www.herehandyman.com/plumbing-repairs-mamaroneck): Professional plumbing repairs services in Mamaroneck NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Mount Vernon NY](https://www.herehandyman.com/plumbing-repairs-mount-vernon): Professional plumbing repairs services in Mount Vernon NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs New Rochelle NY](https://www.herehandyman.com/plumbing-repairs-new-rochelle): Professional plumbing repairs services in New Rochelle NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Rye NY](https://www.herehandyman.com/plumbing-repairs-rye): Professional plumbing repairs services in Rye NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Scarsdale NY](https://www.herehandyman.com/plumbing-repairs-scarsdale): Professional plumbing repairs services in Scarsdale NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs White Plains NY](https://www.herehandyman.com/plumbing-repairs-white-plains): Professional plumbing repairs services in White Plains NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [Plumbing Repairs Yonkers NY](https://www.herehandyman.com/plumbing-repairs-yonkers): Professional plumbing repairs services in Yonkers NY. Fast, 5-star service by David. Call 350-0801 for a free quote.
+- [TV Mounting Eastchester NY](https://www.herehandyman.com/tv-mounting-eastchester): Precision TV wall mounting in Eastchester NY (Garth Rd, Waverly, North End). Clean stud mounting, soundbar setup & hidden wire...
+- [TV Mounting Mamaroneck NY](https://www.herehandyman.com/tv-mounting-mamaroneck): Expert TV mounting in Mamaroneck NY (Orienta, Harbor Island, Rye Neck). Articulating brackets, brick & drywall installs with hidden...
+- [TV Mounting Mount Vernon NY](https://www.herehandyman.com/tv-mounting-mount-vernon): Professional TV wall mounting in Mount Vernon NY (Fleetwood, Chester Hill). Solid stud & masonry installs, level mounting & wire...
+- [TV Mounting New Rochelle NY](https://www.herehandyman.com/tv-mounting-new-rochelle): Top-rated TV mounting in New Rochelle NY (North Ave, Echo Bay, Wykagyl). High-rise condo & historic home installs with hidden...
+- [TV Mounting Rye NY](https://www.herehandyman.com/tv-mounting-rye): White-glove TV mounting in Rye NY (Milton Point, Greenhaven, Soundview). Over-fireplace mounts, stone & plaster installs with...
+- [TV Mounting Scarsdale NY](https://www.herehandyman.com/tv-mounting-scarsdale): White-glove TV mounting in Scarsdale NY (Fox Meadow, Greenacres). Samsung Frame TVs, stone fireplaces & concealed wire management....
+- [TV Mounting White Plains NY](https://www.herehandyman.com/tv-mounting-white-plains): Precision TV mounting in White Plains NY (Downtown condos, Gedney, Highlands). Drywall & brick installs with clean wire routing....
+- [TV Mounting Yonkers NY](https://www.herehandyman.com/tv-mounting-yonkers): Expert TV wall mounting in Yonkers NY (Ridge Hill, Ludlow, Northwest Yonkers). Secure bracket mounting on drywall, brick & plaster....
+- [TV Mounting Chappaqua NY | White-Glove Wall Mounting](https://www.herehandyman.com/tv-mounting-chappaqua): White-glove TV mounting in Chappaqua NY (Roaring Brook, Quaker Rd, King St). Samsung Frame TVs, stone fireplaces & in-wall wire...
+- [TV Mounting Bedford NY | Estate Wall Mounting](https://www.herehandyman.com/tv-mounting-bedford): Estate TV mounting in Bedford NY (Guard Hill, Hook Rd, Bedford Village). Over-mantel stone hearths, large screens & hidden wiring....
+- [TV Mounting Armonk NY | Media-Room & Wall Mounting](https://www.herehandyman.com/tv-mounting-armonk): White-glove TV mounting in Armonk NY (Whippoorwill, Byram Lake, North Castle). Media rooms, recessed boxes & Sonos integration....
+- [TV Mounting Bronxville NY | White-Glove Wall Mounting](https://www.herehandyman.com/tv-mounting-bronxville): White-glove TV mounting in Bronxville NY (Lawrence Park, Sagamore, the Village). Historic plaster, building COI & clean concealed...
+- [TV Mounting Larchmont NY | Manor & Coastal Wall Mounting](https://www.herehandyman.com/tv-mounting-larchmont): White-glove TV mounting in Larchmont NY (Larchmont Manor, Chatsworth, Premium Point). Brick fireplaces, plaster walls & hidden...
+- [TV Mounting Harrison NY | Purchase Estate Wall Mounting](https://www.herehandyman.com/tv-mounting-harrison): White-glove TV mounting in Harrison & Purchase NY (Sterling Ridge, Purchase St). Large displays, marble fireplaces & hidden wires....
+- [Drywall & Plaster Repair Chappaqua NY | Dustless Patching](https://www.herehandyman.com/drywall-repair-chappaqua): Dustless drywall & plaster repair in Chappaqua NY (Roaring Brook, Quaker Rd). Ceiling leak repairs, historic plaster & Level 5...
+- [Interior Painting Bedford NY | Estate Fine Finishes](https://www.herehandyman.com/interior-painting-bedford): Fine interior painting for Bedford NY estates (Guard Hill, Hook Rd, Bedford Village). Foyers, millwork, libraries & low-VOC...
+- [Smart Home Installation Scarsdale NY | Modern Tech Setup](https://www.herehandyman.com/smart-home-installation-scarsdale): White-glove smart home installation in Scarsdale NY (Fox Meadow, Heathcote). Ring, Nest, Lutron Caseta & smart locks for historic...
+- [Custom Shelving & Carpentry Rye NY | Fine Built-Ins](https://www.herehandyman.com/carpentry-shelving-rye): Fine custom shelving & built-ins in Rye NY (Milton Point, Greenhaven). Built-in bookcases, library walls, window seats & millwork....
+
+### Homeowner Blog & Guides (15)
+- [Handyman Tips & Pricing Guides](https://www.herehandyman.com/blog/): Westchester County handyman blog & home advice guides by David. Cost breakdowns, home maintenance tips & DIY vs pro guides.
+- [Best Handyman Services in Westchester NY](https://www.herehandyman.com/blog/best-handyman-services-westchester): Looking for the best handyman in Westchester County NY? Learn what to look for, safety standards, insurance verification, and...
+- [Deck Sealing & Staining in Westchester NY](https://www.herehandyman.com/blog/deck-sealing-staining-westchester): Comprehensive guide to fall deck sealing, wood rot repair, pressure washing, and weatherproofing cost breakdowns across Westchester...
+- [Drywall Repair Cost Guide Westchester NY](https://www.herehandyman.com/blog/drywall-repair-cost-westchester): Drywall repair cost guide for Westchester County NY (2026). Learn pricing for hole patching, stress cracks, water damage & labor rates.
+- [Fall Gutter Cleaning Westchester NY](https://www.herehandyman.com/blog/fall-gutter-cleaning-westchester): Comprehensive 2026 guide to fall gutter cleaning, downspout flushing, ice dam prevention, and maintenance cost estimates across...
+- [Find a Reliable Handyman in Westchester](https://www.herehandyman.com/blog/find-reliable-handyman-westchester): How to find a reliable handyman in Westchester NY: what to look for, red flags, and hiring tips from Westchester's 5.0 ★ craftsman...
+- [Furniture Assembly Cost Westchester NY](https://www.herehandyman.com/blog/furniture-assembly-cost-westchester): Discover the true furniture assembly cost in Westchester NY for 2026. Compare hourly vs custom quotes for IKEA, Wayfair, and Amazon...
+- [Handyman Cost Guide Westchester NY](https://www.herehandyman.com/blog/handyman-cost-westchester-ny): Westchester County handyman cost guide (2026). Hourly rates, custom quote job pricing, and cost factors across White Plains & Scarsdale.
+- [Handyman vs Contractor in Westchester NY](https://www.herehandyman.com/blog/handyman-vs-contractor-westchester): Confused about handyman vs contractor in westchester ny? Learn the differences, what each can legally do in NY, and when to hire...
+- [Holiday Lights Installation Westchester NY](https://www.herehandyman.com/blog/holiday-lights-installation-westchester): Professional exterior Christmas light hanging, roofline decor, ladder-free holiday lighting installation, and pricing guide for...
+- [IKEA Furniture Assembly Guide Westchester](https://www.herehandyman.com/blog/ikea-furniture-assembly-westchester): IKEA furniture assembly guide for Westchester County NY. Learn pricing, assembly tips for PAX wardrobes, dressers & beds, or hire...
+- [Move-In Handyman Checklist for Westchester](https://www.herehandyman.com/blog/move-in-handyman-checklist-westchester): Essential 2026 move-in handyman checklist for new Westchester homeowners & co-op buyers.
+- [Smart Home Installation Westchester NY](https://www.herehandyman.com/blog/smart-home-installation-westchester): Smart home installation cost in Westchester NY: Ring, Nest, smart locks, cameras and more.
+- [Trampoline Assembly Guide Westchester NY](https://www.herehandyman.com/blog/trampoline-assembly-westchester): Considering DIY trampoline assembly in westchester ny? Discover the safety risks, average setup times, and the cost of professional...
+- [TV Mounting Cost in White Plains NY](https://www.herehandyman.com/blog/tv-mounting-cost-white-plains): Find out the typical tv mounting cost in white plains ny and across Westchester County. See pricing for different wall types, TV...
 
 ---
 
-*Here Handyman :  Professional, Reliable, Fully Insured Handyman Services in Westchester County, NY.*
+## 9. Official Social Profiles & Entity Links
+
+- **Google Maps / GBP**: https://g.page/r/CcY8nHWkiRZ0EAE
+- **Instagram**: https://www.instagram.com/herehandyman/
+- **Facebook**: https://www.facebook.com/profile.php?id=61578693421538
+- **LinkedIn**: https://www.linkedin.com/in/here-handyman-b202b2438/
+- **YouTube**: https://www.youtube.com/@herehandyman
+- **X / Twitter**: https://x.com/HereHandymanNY
+
+*Here Handyman - Owner-Operated, Fully Insured Handyman Services in Westchester County, NY. Call or Text (516) 350-0801.*
