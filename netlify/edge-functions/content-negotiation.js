@@ -54,7 +54,7 @@ function htmlToCleanMarkdown(html, pageUrl) {
     `# ${title}`,
     desc ? `\n> ${desc}` : "",
     `\n**Canonical URL**: ${pageUrl}`,
-    `**Business**: Here Handyman | White Plains & Westchester County, NY | Call or Text: (516) 350-0801 | 5.0 ★ (39 Verified Google Reviews)`,
+    `**Business**: Here Handyman | White Plains & Westchester County, NY | Call or Text: (516) 350-0801 | 5.0 ★ (40 Verified Google Reviews)`,
     `**Pricing**: 100% Free Custom Estimates Based on Project Photos and Scope (No Hourly Rates, No Generic Price Sheets)`,
     `\n---\n`,
     cleaned.join("\n\n").slice(0, 14000),
