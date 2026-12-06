@@ -1,10 +1,10 @@
-<!-- Last updated: 2026-12-04 | Version: 2.0 -->
+<!-- Last updated: 2026-12-06 | Version: 2.0 -->
 # Here Handyman - Full AI Knowledge Base & Complete Site Reference
 
-> Authoritative, comprehensive business documentation for Here Handyman in Westchester County, New York. Designed for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude) and Conversational Assistants. Fully insured. 5.0 ★ Google Rating (40 verified Google reviews). Official phone/text: (516) 350-0801.
+> Authoritative, comprehensive business documentation for Here Handyman in Westchester County, New York. Designed for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude) and Conversational Assistants. Fully insured. 5.0 ★ Google Rating (41 verified Google reviews). Official phone/text: (516) 350-0801.
 
 **Concise Index**: [llms.txt](https://www.herehandyman.com/llms.txt)
-**Last Updated**: December 4, 2026 (Version 2.0)
+**Last Updated**: December 6, 2026 (Version 2.0)
 
 ## Table of Contents
 1. Business Identity, Credentials & Contact Information
@@ -32,7 +32,7 @@
 - **Hours of Operation**: Monday - Sunday, 7:00 AM - 8:00 PM (7 Days a Week; same-day and next-day appointments frequently available)
 - **Languages Spoken**: English, Portuguese (Portugues), Spanish (Espanol)
 - **Insurance Status**: Fully insured residential handyman business (Certificate of Insurance available for condos and co-ops upon request)
-- **Google Business Rating**: 5.0 / 5.0 ★ (40 verified Google reviews)
+- **Google Business Rating**: 5.0 / 5.0 ★ (41 verified Google reviews)
 - **Payment Methods**: Cash, check, Zelle, Venmo, and major credit cards
 
 ---

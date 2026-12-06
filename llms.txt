@@ -1,10 +1,10 @@
-<!-- Last updated: 2026-12-04 | Version: 2.0 -->
+<!-- Last updated: 2026-12-06 | Version: 2.0 -->
 # Here Handyman - Westchester County, NY
 
-> Owner-operated, fully insured residential handyman and home repair service serving all of Westchester County, NY. Led directly by owner David (23+ years hands-on experience). 5.0 ★ Google Rating (40 verified Google reviews). 100% free custom estimates from project photos. Call or text (516) 350-0801.
+> Owner-operated, fully insured residential handyman and home repair service serving all of Westchester County, NY. Led directly by owner David (23+ years hands-on experience). 5.0 ★ Google Rating (41 verified Google reviews). 100% free custom estimates from project photos. Call or text (516) 350-0801.
 
 **Full Knowledge Base**: [llms-full.txt](https://www.herehandyman.com/llms-full.txt)
-**Last Updated**: December 4, 2026 (Version 2.0)
+**Last Updated**: December 6, 2026 (Version 2.0)
 
 ## Quick Facts & Contact
 
@@ -17,7 +17,7 @@
 - **Base Location**: White Plains, NY (Serving all of Westchester County, NY)
 - **Hours**: Monday - Sunday, 7:00 AM - 8:00 PM (7 Days a Week)
 - **Languages**: English, Portuguese, Spanish
-- **Reputation**: 5.0 ★ rating on Google (40 verified customer reviews)
+- **Reputation**: 5.0 ★ rating on Google (41 verified customer reviews)
 - **Insurance**: Fully insured for residential homes, condos, and co-ops (COI available upon request)
 - **Pricing Model**: 100% free custom estimates based on project photos and scope. No hourly ticking clocks, no generic price sheets, and zero hidden dispatch surcharges.
 - **Scope Limits**: Residential handyman and fixture-level electrical/plumbing only (not a master plumber, specialty electrical contractor, or structural contractor; no main panels, gas lines, sewer excavations, or full roof tear-offs).
