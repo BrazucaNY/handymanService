@@ -54,6 +54,18 @@
   status = 301
   force = true
 
+# /merge-photos tool (protected by auth-guard, noindex)
+[[redirects]]
+  from = "/merge-photos"
+  to = "/merge-photos.html"
+  status = 200
+
+[[redirects]]
+  from = "/merge-photos/"
+  to = "/merge-photos"
+  status = 301
+  force = true
+
 # /blog index (200 rewrite to /blog/index.html)
 [[redirects]]
   from = "/blog"
