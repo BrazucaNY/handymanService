@@ -835,6 +835,9 @@
       <div class="menu-item active" data-tab="dashboard">
         <i>📊</i> Dashboard
       </div>
+      <div class="menu-item" data-tab="day-schedule">
+        <i>🚗</i> Day Schedule (On My Way)
+      </div>
       <div class="menu-item" data-tab="contacts">
         <i>👤</i> Contacts
       </div>
@@ -1725,6 +1728,74 @@
           <!-- Populated dynamically via JS -->
         </div>
       </div>
+    </div>
+
+    <!-- TAB 11: DAY-BY-DAY GOOGLE CALENDAR SCHEDULE & ON MY WAY -->
+    <div class="tab-content" id="tab-day-schedule">
+      <style>
+        .ds-toolbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:12px; padding:16px 18px; margin-bottom:20px; }
+        .ds-nav-group { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+        .ds-nav-btn { background:#ffffff; color:#071828; border:1px solid #cbd5e1; border-radius:8px; padding:10px 14px; font-weight:700; font-size:14px; cursor:pointer; }
+        .ds-nav-btn:hover { background:#e2e8f0; }
+        .ds-nav-btn.primary { background:#071828; color:#ffffff; border-color:#071828; }
+        .ds-date-input { padding:9px 12px; border-radius:8px; border:1px solid #94a3b8; font-weight:700; font-size:14px; color:#071828; background:#fff; }
+        .ds-day-header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+        .ds-day-title { font-size:20px; font-weight:800; color:#071828; margin:0; }
+        .ds-count-pill { background:#071828; color:#eab308; padding:5px 14px; border-radius:20px; font-size:13px; font-weight:800; }
+        .ds-job-card { background:#ffffff; border:1px solid #cbd5e1; border-left:5px solid #eab308; border-radius:12px; padding:20px; margin-bottom:16px; box-shadow:0 4px 12px rgba(7,24,40,0.05); }
+        .ds-job-top { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+        .ds-time-badge { display:inline-block; background:#071828; color:#eab308; font-weight:800; font-size:13px; padding:5px 12px; border-radius:6px; letter-spacing:0.3px; }
+        .ds-job-title { font-size:18px; font-weight:800; color:#071828; margin:8px 0 4px; }
+        .ds-meta-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:10px; margin:12px 0; }
+        .ds-meta-box { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:10px 12px; }
+        .ds-meta-label { font-size:11px; font-weight:800; color:#64748b; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:4px; display:block; }
+        .ds-inline-input { width:100%; border:1px solid #cbd5e1; border-radius:6px; padding:7px 10px; font-size:14px; font-weight:600; color:#071828; background:#fff; }
+        .ds-eta-row { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:14px 0 10px; }
+        .ds-eta-pill { padding:7px 14px; border-radius:20px; border:1px solid #cbd5e1; background:#ffffff; color:#071828; font-weight:700; font-size:13px; cursor:pointer; }
+        .ds-eta-pill.active { background:#071828; color:#eab308; border-color:#071828; }
+        .ds-msg-preview { width:100%; min-height:66px; border:1px solid #cbd5e1; border-radius:8px; padding:10px 12px; font-size:13.5px; color:#1e293b; background:#f8fafc; font-family:inherit; resize:vertical; margin-bottom:14px; }
+        .ds-actions { display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px; }
+        .ds-btn { padding:12px 14px; border-radius:8px; border:none; font-weight:800; font-size:14px; cursor:pointer; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; }
+        .ds-btn-gv { background:#16a34a; color:#ffffff; }
+        .ds-btn-gv:hover { background:#15803d; }
+        .ds-btn-sms { background:#2563eb; color:#ffffff; }
+        .ds-btn-sms:hover { background:#1d4ed8; }
+        .ds-btn-map { background:#071828; color:#eab308; }
+        .ds-btn-rev { background:#f59e0b; color:#071828; }
+        .ds-toast { position:fixed; bottom:24px; right:24px; z-index:9999; background:#071828; color:#ffffff; border:2px solid #eab308; padding:14px 20px; border-radius:10px; font-weight:700; font-size:14px; box-shadow:0 12px 30px rgba(0,0,0,0.3); display:none; max-width:360px; }
+      </style>
+
+      <div class="card-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px;border-bottom:1px solid var(--border);padding-bottom:14px;">
+          <div>
+            <h3 style="margin-bottom:4px;font-size:22px;color:var(--navy);">🚗 Day-by-Day Schedule &amp; On My Way</h3>
+            <p style="font-size:13.5px;color:var(--muted);margin:0;">Live from your Google Calendar, one day at a time. Tap once to copy your ETA text and open Google Voice.</p>
+          </div>
+          <a id="dsOpenCalLink" href="https://calendar.google.com/calendar/u/0/r/day" target="_blank" rel="noopener" class="ds-nav-btn primary" style="text-decoration:none;">📅 Open Google Calendar ↗</a>
+        </div>
+
+        <div class="ds-toolbar">
+          <div class="ds-nav-group">
+            <button type="button" class="ds-nav-btn" id="dsPrevDay">◀ Prev Day</button>
+            <input type="date" id="dsDatePicker" class="ds-date-input" aria-label="Select schedule date"/>
+            <button type="button" class="ds-nav-btn" id="dsNextDay">Next Day ▶</button>
+          </div>
+          <div class="ds-nav-group">
+            <button type="button" class="ds-nav-btn primary" id="dsTodayBtn">Today</button>
+            <button type="button" class="ds-nav-btn" id="dsRefreshBtn">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <div class="ds-day-header">
+          <h4 class="ds-day-title" id="dsDayLabel">Loading schedule...</h4>
+          <span class="ds-count-pill" id="dsCountPill">0 Jobs</span>
+        </div>
+
+        <div id="dsStatusBanner" style="display:none;padding:14px 16px;border-radius:8px;margin-bottom:16px;font-size:14px;font-weight:600;"></div>
+        <div id="dsJobsList"></div>
+      </div>
+
+      <div id="dsToast" class="ds-toast"></div>
     </div>
   </main>
 
@@ -2867,6 +2938,9 @@
 
         if (targetTab === 'invoices') {
           loadInvoices();
+        }
+        if (targetTab === 'day-schedule' && window.loadDaySchedule) {
+          window.loadDaySchedule();
         }
         if (targetTab === 'before-after' && window.baDraw) {
           window.baDraw();
@@ -4495,6 +4569,324 @@
       if (btn) btn.innerText = "Run TypeSafe AI GA4 Analysis 🚀";
     }
   }
+  </script>
+
+  <script>
+  (function () {
+    function getTodayNyStr() {
+      var parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/New_York',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).formatToParts(new Date());
+      var y = parts.find(function (p) { return p.type === 'year'; }).value;
+      var m = parts.find(function (p) { return p.type === 'month'; }).value;
+      var d = parts.find(function (p) { return p.type === 'day'; }).value;
+      return y + '-' + m + '-' + d;
+    }
+
+    function shiftDateStr(dateStr, deltaDays) {
+      var p = dateStr.split('-').map(Number);
+      var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2] + deltaDays, 12, 0, 0));
+      var y = dt.getUTCFullYear();
+      var m = String(dt.getUTCMonth() + 1).padStart(2, '0');
+      var d = String(dt.getUTCDate()).padStart(2, '0');
+      return y + '-' + m + '-' + d;
+    }
+
+    function formatFriendlyDay(dateStr) {
+      var p = dateStr.split('-').map(Number);
+      var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12, 0, 0));
+      var todayStr = getTodayNyStr();
+      var prefix = '';
+      if (dateStr === todayStr) prefix = 'Today - ';
+      else if (dateStr === shiftDateStr(todayStr, 1)) prefix = 'Tomorrow - ';
+      else if (dateStr === shiftDateStr(todayStr, -1)) prefix = 'Yesterday - ';
+      return prefix + new Intl.DateTimeFormat('en-US', {
+        timeZone: 'UTC',
+        weekday: 'long',
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric'
+      }).format(dt);
+    }
+
+    function escHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function normalizeUsPhone(raw) {
+      var digits = String(raw || '').replace(/\D/g, '');
+      if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
+      if (digits.length !== 10) return null;
+      return {
+        ten: digits,
+        e164: '+1' + digits,
+        display: '(' + digits.slice(0, 3) + ') ' + digits.slice(3, 6) + '-' + digits.slice(6)
+      };
+    }
+
+    function buildOnMyWayText(firstName, etaMins) {
+      var greeting = firstName && firstName.toLowerCase() !== 'customer' ? 'Hi ' + firstName : 'Hi';
+      return greeting + ', this is David from Here Handyman. I am on my way to you now and should arrive in about ' + etaMins + ' minutes!';
+    }
+
+    function buildReviewText(firstName) {
+      var greeting = firstName && firstName.toLowerCase() !== 'customer' ? 'Hi ' + firstName : 'Hi';
+      return greeting + ', thank you for having me by today! If you are happy with the work, a quick Google review really helps my small business: https://www.herehandyman.com/reviews - David, Here Handyman';
+    }
+
+    var toastTimer = null;
+    function showDsToast(msg) {
+      var el = document.getElementById('dsToast');
+      if (!el) return;
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.style.display = 'none';
+      }, 4200);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(function () {
+          fallbackCopy(text);
+        });
+      }
+      fallbackCopy(text);
+      return Promise.resolve();
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    var currentDateStr = getTodayNyStr();
+
+    function updateCalLink(dateStr) {
+      var calLink = document.getElementById('dsOpenCalLink');
+      if (!calLink) return;
+      var p = dateStr.split('-').map(Number);
+      calLink.href = 'https://calendar.google.com/calendar/u/0/r/day/' + p[0] + '/' + p[1] + '/' + p[2];
+    }
+
+    function renderDayJobs(events) {
+      var listEl = document.getElementById('dsJobsList');
+      var countEl = document.getElementById('dsCountPill');
+      if (!listEl) return;
+
+      var count = events.length;
+      if (countEl) countEl.textContent = count + (count === 1 ? ' Job' : ' Jobs');
+
+      if (!count) {
+        listEl.innerHTML =
+          '<div style="text-align:center;padding:42px 20px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:12px;color:#475569;">' +
+            '<div style="font-size:32px;margin-bottom:8px;">📅</div>' +
+            '<div style="font-weight:800;font-size:16px;color:#071828;margin-bottom:4px;">No jobs scheduled on this day</div>' +
+            '<div style="font-size:13.5px;">Use Prev Day / Next Day above or open Google Calendar to add a booking.</div>' +
+          '</div>';
+        return;
+      }
+
+      listEl.innerHTML = events.map(function (ev, idx) {
+        var timeLabel = ev.allDay ? 'All Day' : (ev.startTimeLabel + (ev.endTimeLabel ? ' - ' + ev.endTimeLabel : ''));
+        var defaultEta = 20;
+        var defaultMsg = buildOnMyWayText(ev.firstName, defaultEta);
+        var mapsUrl = ev.location ? 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(ev.location) : '';
+
+        return (
+          '<div class="ds-job-card" data-job-idx="' + idx + '">' +
+            '<div class="ds-job-top">' +
+              '<div>' +
+                '<span class="ds-time-badge">🕒 ' + escHtml(timeLabel) + '</span>' +
+                '<div class="ds-job-title">' + escHtml(ev.summary) + '</div>' +
+              '</div>' +
+              (ev.htmlLink ? '<a href="' + escHtml(ev.htmlLink) + '" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:700;color:#2563eb;text-decoration:underline;">Open Event ↗</a>' : '') +
+            '</div>' +
+
+            '<div class="ds-meta-grid">' +
+              '<div class="ds-meta-box">' +
+                '<span class="ds-meta-label">Customer First Name</span>' +
+                '<input type="text" class="ds-inline-input ds-name-input" value="' + escHtml(ev.firstName) + '" placeholder="First name"/>' +
+              '</div>' +
+              '<div class="ds-meta-box">' +
+                '<span class="ds-meta-label">Customer Phone (Google Voice / SMS)</span>' +
+                '<input type="tel" class="ds-inline-input ds-phone-input" value="' + escHtml(ev.phoneDisplay) + '" placeholder="(914) 555-1234"/>' +
+              '</div>' +
+              '<div class="ds-meta-box">' +
+                '<span class="ds-meta-label">Job Address</span>' +
+                '<div style="font-size:14px;font-weight:600;color:#071828;padding-top:4px;">' + (ev.location ? escHtml(ev.location) : '<span style="color:#94a3b8;">No address in calendar event</span>') + '</div>' +
+              '</div>' +
+            '</div>' +
+
+            (ev.description
+              ? '<details style="margin:8px 0 12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;">' +
+                  '<summary style="font-size:13px;font-weight:700;color:#334155;cursor:pointer;">View Calendar Notes</summary>' +
+                  '<pre style="white-space:pre-wrap;font-family:inherit;font-size:13px;color:#475569;margin:8px 0 0;">' + escHtml(ev.description) + '</pre>' +
+                '</details>'
+              : '') +
+
+            '<div class="ds-eta-row">' +
+              '<span style="font-size:12.5px;font-weight:800;color:#475569;">ETA:</span>' +
+              [10, 15, 20, 30, 45].map(function (m) {
+                return '<button type="button" class="ds-eta-pill' + (m === defaultEta ? ' active' : '') + '" data-eta="' + m + '">' + m + ' min</button>';
+              }).join('') +
+            '</div>' +
+
+            '<textarea class="ds-msg-preview" aria-label="On My Way message">' + escHtml(defaultMsg) + '</textarea>' +
+
+            '<div class="ds-actions">' +
+              '<button type="button" class="ds-btn ds-btn-gv" data-action="gv-eta">💬 Google Voice: On My Way</button>' +
+              '<button type="button" class="ds-btn ds-btn-sms" data-action="sms-eta">📱 Phone SMS</button>' +
+              (mapsUrl
+                ? '<a href="' + escHtml(mapsUrl) + '" target="_blank" rel="noopener" class="ds-btn ds-btn-map">🗺️ Drive Now</a>'
+                : '<button type="button" class="ds-btn ds-btn-map" disabled style="opacity:0.45;cursor:not-allowed;">🗺️ No Address</button>') +
+              '<button type="button" class="ds-btn ds-btn-rev" data-action="gv-review">⭐ Job Done: Review Text</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+
+      // Attach listeners per card
+      listEl.querySelectorAll('.ds-job-card').forEach(function (card) {
+        var nameInput = card.querySelector('.ds-name-input');
+        var phoneInput = card.querySelector('.ds-phone-input');
+        var msgBox = card.querySelector('.ds-msg-preview');
+        var etaPills = card.querySelectorAll('.ds-eta-pill');
+        var selectedEta = 20;
+
+        function refreshMsg() {
+          msgBox.value = buildOnMyWayText((nameInput.value || '').trim(), selectedEta);
+        }
+
+        etaPills.forEach(function (pill) {
+          pill.addEventListener('click', function () {
+            etaPills.forEach(function (p) { p.classList.remove('active'); });
+            pill.classList.add('active');
+            selectedEta = Number(pill.getAttribute('data-eta')) || 20;
+            refreshMsg();
+          });
+        });
+
+        nameInput.addEventListener('input', refreshMsg);
+
+        card.querySelector('[data-action="gv-eta"]').addEventListener('click', function () {
+          var phone = normalizeUsPhone(phoneInput.value);
+          var text = msgBox.value.trim();
+          copyText(text).then(function () {
+            if (!phone) {
+              showDsToast('Message copied! Enter customer phone number to open their Google Voice thread.');
+              window.open('https://voice.google.com/u/0/messages', '_blank', 'noopener');
+              return;
+            }
+            showDsToast('Message copied! Paste & tap Send to ' + phone.display + ' in Google Voice.');
+            window.open('https://voice.google.com/u/0/messages?itemId=t.' + encodeURIComponent(phone.e164), '_blank', 'noopener');
+          });
+        });
+
+        card.querySelector('[data-action="sms-eta"]').addEventListener('click', function () {
+          var phone = normalizeUsPhone(phoneInput.value);
+          var text = msgBox.value.trim();
+          if (!phone) {
+            showDsToast('Please enter a valid 10-digit phone number first.');
+            phoneInput.focus();
+            return;
+          }
+          window.location.href = 'sms:' + phone.e164 + '?&body=' + encodeURIComponent(text);
+        });
+
+        card.querySelector('[data-action="gv-review"]').addEventListener('click', function () {
+          var phone = normalizeUsPhone(phoneInput.value);
+          var revText = buildReviewText((nameInput.value || '').trim());
+          copyText(revText).then(function () {
+            if (!phone) {
+              showDsToast('Review request copied! Open Google Voice to send.');
+              window.open('https://voice.google.com/u/0/messages', '_blank', 'noopener');
+              return;
+            }
+            showDsToast('Review link text copied! Paste & send to ' + phone.display + ' in Google Voice.');
+            window.open('https://voice.google.com/u/0/messages?itemId=t.' + encodeURIComponent(phone.e164), '_blank', 'noopener');
+          });
+        });
+      });
+    }
+
+    window.loadDaySchedule = async function (dateStr) {
+      if (dateStr) currentDateStr = dateStr;
+      var picker = document.getElementById('dsDatePicker');
+      var label = document.getElementById('dsDayLabel');
+      var banner = document.getElementById('dsStatusBanner');
+      var listEl = document.getElementById('dsJobsList');
+
+      if (picker) picker.value = currentDateStr;
+      if (label) label.textContent = formatFriendlyDay(currentDateStr);
+      updateCalLink(currentDateStr);
+
+      if (banner) banner.style.display = 'none';
+      if (listEl) {
+        listEl.innerHTML = '<div style="padding:32px;text-align:center;color:#64748b;font-weight:600;">Loading Google Calendar for ' + escHtml(currentDateStr) + '...</div>';
+      }
+
+      try {
+        var res = await fetch('/.netlify/functions/calendar-day?date=' + encodeURIComponent(currentDateStr), {
+          headers: window.getAuthHeaders ? window.getAuthHeaders() : {}
+        });
+        var data = await res.json();
+        if (!res.ok || !data.success) {
+          throw new Error((data && data.error) || 'Failed to load schedule (HTTP ' + res.status + ')');
+        }
+        renderDayJobs(data.events || []);
+      } catch (err) {
+        if (banner) {
+          banner.style.display = 'block';
+          banner.style.background = '#fef2f2';
+          banner.style.border = '1px solid #fecaca';
+          banner.style.color = '#991b1b';
+          banner.textContent = 'Could not load Google Calendar: ' + err.message;
+        }
+        if (listEl) listEl.innerHTML = '';
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var prevBtn = document.getElementById('dsPrevDay');
+      var nextBtn = document.getElementById('dsNextDay');
+      var todayBtn = document.getElementById('dsTodayBtn');
+      var refreshBtn = document.getElementById('dsRefreshBtn');
+      var picker = document.getElementById('dsDatePicker');
+
+      if (picker) {
+        picker.value = currentDateStr;
+        picker.addEventListener('change', function () {
+          if (picker.value) window.loadDaySchedule(picker.value);
+        });
+      }
+      if (prevBtn) prevBtn.addEventListener('click', function () { window.loadDaySchedule(shiftDateStr(currentDateStr, -1)); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { window.loadDaySchedule(shiftDateStr(currentDateStr, 1)); });
+      if (todayBtn) todayBtn.addEventListener('click', function () { window.loadDaySchedule(getTodayNyStr()); });
+      if (refreshBtn) refreshBtn.addEventListener('click', function () { window.loadDaySchedule(currentDateStr); });
+
+      if (window.location.hash === '#day-schedule') {
+        var tabBtn = document.querySelector('.menu-item[data-tab="day-schedule"]');
+        if (tabBtn) tabBtn.click();
+      }
+    });
+  })();
   </script>
 </body>
 </html>

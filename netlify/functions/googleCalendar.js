@@ -280,6 +280,139 @@ export async function updateGoogleCalendarEventByBookingId(bookingId, email, new
   }
 }
 
+function getNyOffsetString(dateStr) {
+  const [year, month, day] = dateStr.split('-').map(Number);
+  const probe = new Date(Date.UTC(year, month - 1, day, 12, 0, 0));
+  const tzName = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York',
+    timeZoneName: 'short'
+  }).format(probe);
+  return tzName.includes('EDT') ? '-04:00' : '-05:00';
+}
+
+function formatNyTime(isoStr) {
+  if (!isoStr) return '';
+  try {
+    return new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true
+    }).format(new Date(isoStr));
+  } catch {
+    return '';
+  }
+}
+
+function extractPhone(text) {
+  if (!text) return { display: '', e164: '' };
+  const matches = text.match(/(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}/g) || [];
+  for (const m of matches) {
+    const digits = m.replace(/\D/g, '');
+    const ten = digits.length === 11 && digits.startsWith('1') ? digits.slice(1) : digits;
+    if (ten.length === 10 && ten !== '5163500801' && ten !== '5165300801') {
+      return {
+        display: `(${ten.slice(0, 3)}) ${ten.slice(3, 6)}-${ten.slice(6)}`,
+        e164: `+1${ten}`
+      };
+    }
+  }
+  return { display: '', e164: '' };
+}
+
+function extractCustomerName(summary, description) {
+  const desc = description || '';
+  const sum = (summary || '').trim();
+  const custMatch = desc.match(/(?:^|\n)\s*(?:Customer|Client|Name)\s*:\s*([^\n]+)/i);
+  if (custMatch && custMatch[1].trim()) {
+    return custMatch[1].trim();
+  }
+  // Pattern from website booking: "🔨 [BK-...] Service - Customer Name"
+  const dashParts = sum.split(/\s+-\s+/);
+  if (dashParts.length >= 2) {
+    const last = dashParts[dashParts.length - 1].trim();
+    if (last && last.length <= 45) return last;
+  }
+  return sum.replace(/^[^\w]+/, '').trim() || 'Customer';
+}
+
+function extractEmail(description, attendees) {
+  const desc = description || '';
+  const m = desc.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g) || [];
+  for (const em of m) {
+    if (!em.toLowerCase().includes('herehandyman.com')) return em;
+  }
+  if (Array.isArray(attendees)) {
+    for (const a of attendees) {
+      if (a.email && !a.email.toLowerCase().includes('herehandyman.com') && !a.self) {
+        return a.email;
+      }
+    }
+  }
+  return '';
+}
+
+/**
+ * Fetches all Google Calendar events for a single day (YYYY-MM-DD in America/New_York).
+ */
+export async function getGoogleCalendarDayEvents(dateStr) {
+  const token = await getAccessToken();
+  if (!token || !GOOGLE_CALENDAR_ID) {
+    throw new Error('Google Calendar Service Account credentials or Calendar ID not configured.');
+  }
+
+  const offset = getNyOffsetString(dateStr);
+  const timeMin = `${dateStr}T00:00:00${offset}`;
+  const timeMax = `${dateStr}T23:59:59${offset}`;
+
+  const url =
+    `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(GOOGLE_CALENDAR_ID)}/events` +
+    `?singleEvents=true&orderBy=startTime&timeZone=America/New_York` +
+    `&timeMin=${encodeURIComponent(timeMin)}&timeMax=${encodeURIComponent(timeMax)}`;
+
+  const res = await fetch(url, {
+    headers: { Authorization: `Bearer ${token}` }
+  });
+
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`Google Calendar API error (${res.status}): ${errText}`);
+  }
+
+  const data = await res.json();
+  const items = (data.items || []).filter(ev => ev.status !== 'cancelled');
+
+  return items.map(ev => {
+    const summary = ev.summary || '(No Title)';
+    const description = ev.description || '';
+    const location = ev.location || '';
+    const allDay = Boolean(ev.start && ev.start.date && !ev.start.dateTime);
+    const startIso = (ev.start && (ev.start.dateTime || ev.start.date)) || '';
+    const endIso = (ev.end && (ev.end.dateTime || ev.end.date)) || '';
+    const phone = extractPhone(`${summary}\n${description}`);
+    const customerName = extractCustomerName(summary, description);
+    const email = extractEmail(description, ev.attendees);
+
+    return {
+      id: ev.id,
+      summary,
+      customerName,
+      firstName: customerName.split(/\s+/)[0] || 'there',
+      location,
+      description,
+      phoneDisplay: phone.display,
+      phoneE164: phone.e164,
+      email,
+      allDay,
+      startIso,
+      endIso,
+      startTimeLabel: allDay ? 'All Day' : formatNyTime(startIso),
+      endTimeLabel: allDay ? '' : formatNyTime(endIso),
+      htmlLink: ev.htmlLink || ''
+    };
+  });
+}
+
 export async function handler() {
   return {
     statusCode: 404,
