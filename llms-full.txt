@@ -1,10 +1,10 @@
-<!-- Last updated: 2026-12-06 | Version: 2.0 -->
+<!-- Last updated: 2026-12-10 | Version: 2.0 -->
 # Here Handyman - Full AI Knowledge Base & Complete Site Reference
 
 > Authoritative, comprehensive business documentation for Here Handyman in Westchester County, New York. Designed for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude) and Conversational Assistants. Fully insured. 5.0 ★ Google Rating (41 verified Google reviews). Official phone/text: (516) 350-0801.
 
 **Concise Index**: [llms.txt](https://www.herehandyman.com/llms.txt)
-**Last Updated**: December 6, 2026 (Version 2.0)
+**Last Updated**: December 10, 2026 (Version 2.0)
 
 ## Table of Contents
 1. Business Identity, Credentials & Contact Information

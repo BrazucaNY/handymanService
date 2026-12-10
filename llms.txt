@@ -1,10 +1,10 @@
-<!-- Last updated: 2026-12-06 | Version: 2.0 -->
+<!-- Last updated: 2026-12-10 | Version: 2.0 -->
 # Here Handyman - Westchester County, NY
 
 > Owner-operated, fully insured residential handyman and home repair service serving all of Westchester County, NY. Led directly by owner David (23+ years hands-on experience). 5.0 ★ Google Rating (41 verified Google reviews). 100% free custom estimates from project photos. Call or text (516) 350-0801.
 
 **Full Knowledge Base**: [llms-full.txt](https://www.herehandyman.com/llms-full.txt)
-**Last Updated**: December 6, 2026 (Version 2.0)
+**Last Updated**: December 10, 2026 (Version 2.0)
 
 ## Quick Facts & Contact
 
