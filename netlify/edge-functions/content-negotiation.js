@@ -77,25 +77,39 @@ export default async (request, context) => {
     return Response.redirect(new URL("/", request.url), 301);
   }
 
-  // 301 redirects for legacy URLs to eliminate Search Console 404 alerts
-  if (
-    url.pathname === "/book-appointment" ||
-    url.pathname === "/book-appointment/" ||
-    url.pathname === "/book-appointment.html" ||
-    url.pathname === "/book-online" ||
-    url.pathname === "/book-online/"
-  ) {
-    return Response.redirect(new URL("/book", request.url), 301);
-  }
-  if (
-    url.pathname === "/our-services" ||
-    url.pathname === "/our-services/" ||
-    url.pathname === "/our-services.html"
-  ) {
-    return Response.redirect(new URL("/services", request.url), 301);
-  }
-  if (url.pathname === "/contact-us" || url.pathname === "/contact-us/") {
-    return Response.redirect(new URL("/contact", request.url), 301);
+  // 301 redirects for legacy & commonly crawled URLs to eliminate Search Console 404 alerts
+  const normalizedPath = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "").toLowerCase() : "/";
+  const legacyRedirects = {
+    "/book-appointment": "/book",
+    "/book-appointment.html": "/book",
+    "/book-online": "/book",
+    "/book.": "/book",
+    "/schedule": "/book",
+    "/schedule.html": "/book",
+    "/offer": "/book",
+    "/offer.html": "/book",
+    "/offers": "/book",
+    "/estimate": "/book",
+    "/estimates": "/book",
+    "/quote": "/book",
+    "/our-services": "/services",
+    "/our-services.html": "/services",
+    "/pricing": "/services",
+    "/price": "/services",
+    "/contact-us": "/contact",
+    "/about-us": "/about",
+    "/warranty": "/about",
+    "/financing": "/services",
+    "/portfolio": "/gallery",
+    "/testimonials": "/reviews",
+    "/faq": "/",
+    "/faqs": "/",
+    "/home": "/",
+    "/privacy": "/privacy-policy",
+    "/privacy.html": "/privacy-policy"
+  };
+  if (legacyRedirects[normalizedPath]) {
+    return Response.redirect(new URL(legacyRedirects[normalizedPath], request.url), 301);
   }
 
   const accept = request.headers.get("accept") || "";
