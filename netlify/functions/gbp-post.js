@@ -12,10 +12,12 @@ const env_client_id = process.env.GOOGLE_CLIENT_ID || process.env.CLIENT_ID || p
 const env_client_secret = process.env.GOOGLE_CLIENT_SECRET || process.env.CLIENT_SECRET || process.env.GMB_CLIENT_SECRET;
 const env_refresh_token = process.env.GOOGLE_OAUTH_REFRESH_TOKEN || process.env.GOOGLE_REFRESH_TOKEN || process.env.REFRESH_TOKEN || process.env.GMB_REFRESH_TOKEN || process.env.GBP_REFRESH_TOKEN;
 
-async function getAccessToken(requestRefreshToken, requestClientId, requestClientSecret) {
-  const client_id = requestClientId || env_client_id;
-  const client_secret = requestClientSecret || env_client_secret;
-  const refresh_token = requestRefreshToken || env_refresh_token;
+const ALLOWED_ORIGIN = 'https://www.herehandyman.com';
+
+async function getAccessToken() {
+  const client_id = env_client_id;
+  const client_secret = env_client_secret;
+  const refresh_token = env_refresh_token;
 
   // Option A: Primary Owner User OAuth 2.0 Refresh Token
   if (client_id && client_secret && refresh_token) {
@@ -80,8 +82,8 @@ export async function handler(event, context) {
     return {
       statusCode: 204,
       headers: {
-        'Access-Control-Allow-Origin': '*',
-        'Access-Control-Allow-Headers': 'Content-Type',
+        'Access-Control-Allow-Origin': ALLOWED_ORIGIN,
+        'Access-Control-Allow-Headers': 'Content-Type, Authorization',
         'Access-Control-Allow-Methods': 'POST, OPTIONS'
       },
       body: ''
@@ -91,7 +93,7 @@ export async function handler(event, context) {
   if (event.httpMethod !== 'POST') {
     return {
       statusCode: 405,
-      headers: { 'Access-Control-Allow-Origin': '*' },
+      headers: { 'Access-Control-Allow-Origin': ALLOWED_ORIGIN },
       body: JSON.stringify({ error: 'Method Not Allowed' })
     };
   }
@@ -100,16 +102,16 @@ export async function handler(event, context) {
   if (!isAuthorized) {
     return {
       statusCode: 401,
-      headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json' },
+      headers: { 'Access-Control-Allow-Origin': ALLOWED_ORIGIN, 'Content-Type': 'application/json' },
       body: JSON.stringify({ error: 'Unauthorized: Invalid or expired staff token' })
     };
   }
 
   try {
     const body = JSON.parse(event.body || '{}');
-    const { title, summary, town, imageUrl, imageData, ctaUrl, refreshToken, clientId, clientSecret } = body;
+    const { title, summary, town, imageUrl, imageData, ctaUrl } = body;
 
-    const accessToken = await getAccessToken(refreshToken, clientId, clientSecret);
+    const accessToken = await getAccessToken();
 
     // 1. Dynamic Account Discovery
     let rawAccount = "107235988987982670835";
@@ -144,16 +146,24 @@ export async function handler(event, context) {
     // Clean final URL format: https://mybusiness.googleapis.com/v4/accounts/{accountId}/locations/{locationId}/localPosts
     const postApiUrl = `https://mybusiness.googleapis.com/v4/accounts/${cleanAccountId}/locations/${cleanLocationId}/localPosts`;
 
-    const postSummary = summary || `Before & After: ${title || 'Handyman Service'} in ${town || 'Westchester'}, NY
+    const sanitizeGbpSummary = (text) =>
+      String(text || '')
+        .replace(/https?:\/\/\S+/gi, '')
+        .replace(/\b(?:www\.)?herehandyman\.com\S*/gi, '')
+        .replace(/(?:📞|Call\/Text:?)?\s*(?:\+?1[-.\s]?)?\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}/gi, '')
+        .replace(/🌐\s*/g, '')
+        .replace(/[ \t]+\n/g, '\n')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
 
-Professional handyman repair and installation by Here Handyman.
+    const fallbackSummary = `Before & After: ${title || 'Handyman Service'} in ${town || 'Westchester'}, NY
 
-Need small home repairs, mounting, or installations in Westchester County?
+Owner-operated handyman repair, mounting, and installation by Here Handyman serving Westchester County homeowners with 23+ years of hands-on craftsmanship and free custom estimates from project photos.
 
 📍 ${town || 'White Plains'}, NY
-🔨 Here Handyman
-📞 Call/Text: (516) 350-0801
-🌐 https://www.herehandyman.com/book`;
+🔨 Here Handyman · Tap Book Online or Call on our profile to request your free estimate.`;
+
+    const postSummary = sanitizeGbpSummary(summary) || fallbackSummary;
 
     const postPayload = {
       languageCode: "en-US",
@@ -217,14 +227,14 @@ Need small home repairs, mounting, or installations in Westchester County?
       console.error("GBP Post Creation Error:", gbpData);
       return {
         statusCode: gbpRes.status || 500,
-        headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json' },
+        headers: { 'Access-Control-Allow-Origin': ALLOWED_ORIGIN, 'Content-Type': 'application/json' },
         body: JSON.stringify({ error: gbpData.error?.message || 'GBP API Error', details: gbpData })
       };
     }
 
     return {
       statusCode: 200,
-      headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json' },
+      headers: { 'Access-Control-Allow-Origin': ALLOWED_ORIGIN, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         success: true,
         message: "Successfully published post to Google Business Profile!",
@@ -239,7 +249,7 @@ Need small home repairs, mounting, or installations in Westchester County?
     console.error("GBP Post function exception:", err);
     return {
       statusCode: 500,
-      headers: { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'application/json' },
+      headers: { 'Access-Control-Allow-Origin': ALLOWED_ORIGIN, 'Content-Type': 'application/json' },
       body: JSON.stringify({ error: err.message || 'Internal Server Error' })
     };
   }

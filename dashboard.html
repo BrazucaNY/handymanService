@@ -772,7 +772,7 @@
     "ratingValue": "5.0",
     "bestRating": "5",
     "worstRating": "1",
-    "reviewCount": "42"
+    "reviewCount": "43"
   },
   "geo": {
     "@type": "GeoCoordinates",
@@ -4000,7 +4000,7 @@
           body: JSON.stringify({
             title: photo.title,
             town: photo.town,
-            summary: "Before & After Project: " + photo.title + " in " + photo.town + ", NY\n\nNeed home repairs, mounting, or assembly done right in Westchester County?\n\n📍 " + photo.town + ", NY\n🔨 Here Handyman\n📞 (516) 350-0801\n🌐 https://www.herehandyman.com/book",
+            summary: "Before & After Project: " + photo.title + " in " + photo.town + ", NY\n\nNeed home repairs, mounting, or assembly done right in Westchester County? Tap Book Online below or tap Call on our profile for a free custom estimate from your project photos.\n\n📍 " + photo.town + ", NY\n🔨 Here Handyman",
             imageUrl: isHttp ? photo.photo_url : undefined,
             imageData: jpegData
           })
@@ -4478,7 +4478,7 @@
           window.addPhotoToShowcase(newPhoto);
         }
 
-        var postSummary = caption || (title + " in " + town + ", NY\n\nNeed home repairs, mounting, or assembly done right in Westchester County?\n\n📍 " + town + ", NY\n🔨 Here Handyman\n📞 (516) 350-0801\n🌐 https://www.herehandyman.com/book");
+        var postSummary = caption || (title + " in " + town + ", NY\n\nNeed home repairs, mounting, or assembly done right in Westchester County? Tap Book Online below or tap Call on our profile for a free custom estimate from your project photos.\n\n📍 " + town + ", NY\n🔨 Here Handyman");
         // Keep the geotagged JPEG if it's under Google's 5 MB limit, otherwise shrink it.
         var gbpImagePromise = (out.length * 0.75 <= 4.5 * 1024 * 1024)
           ? Promise.resolve(out)
