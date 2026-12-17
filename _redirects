@@ -14,6 +14,7 @@ https://herehandyman.com/*       https://www.herehandyman.com/:splat  301!
 /skills-lock.json                /404.html                            404!
 /.env*                           /404.html                            404!
 /scripts/*                       /404.html                            404!
+/docs/*                          /404.html                            404!
 /articles/*                      /404.html                            404!
 /*.md                            /404.html                            404!
 
