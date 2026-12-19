@@ -406,6 +406,17 @@ async function handleFinalSubmit() {
 }
 
 function renderConfirmationScreen(id, startIso) {
+  if (typeof window.hhTrackEvent === 'function') {
+    window.hhTrackEvent('generate_lead', {
+      event_category: 'conversion',
+      event_label: 'Online Booking Confirmed',
+      lead_type: 'online_booking',
+      service_name: state.service ? state.service.name : '',
+      zip_code: state.zip || '',
+      value: 1,
+      currency: 'USD'
+    });
+  }
   const wizardContainer = document.getElementById('bookingWizard');
   const startDate = new Date(startIso);
   const durationMs = (state.service.duration || 60) * 60 * 1000;

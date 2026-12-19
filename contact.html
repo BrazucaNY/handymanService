@@ -633,6 +633,15 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   }
 
   if (success) {
+    if (typeof window.hhTrackEvent === 'function') {
+      window.hhTrackEvent('generate_lead', {
+        event_category: 'conversion',
+        event_label: 'Contact Page Quote Form',
+        lead_type: 'contact_form',
+        value: 1,
+        currency: 'USD'
+      });
+    }
     status.style.color = '#15803d';
     status.textContent = 'Thank you! Your message has been sent. David will be in touch shortly.';
     form.reset();
@@ -645,5 +654,6 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   }
 });
 </script>
+<script defer src="/js/analytics-events.js"></script>
 </body>
 </html>

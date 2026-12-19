@@ -35,51 +35,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta content="Here Handyman" name="author"/>
   <meta content="US-NY" name="geo.region"/>
   <meta content="White Plains, Westchester County" name="geo.placename"/>
-  <script>
-   (function(){
-    let loaded=false;
-    function loadGA(){
-      if(loaded)return;loaded=true;
-      const s=document.createElement('script');
-      s.src='https://www.googletagmanager.com/gtag/js?id=G-7QYNVWMYJJ';
-      s.async=true;document.head.appendChild(s);
-      window.dataLayer=window.dataLayer||[];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js',new Date());gtag('config','G-7QYNVWMYJJ',{anonymize_ip:true});
-    }
-    setTimeout(loadGA,4000);
-    ['scroll','mousemove','touchstart','keydown'].forEach(e=>window.addEventListener(e,loadGA,{once:true}));
-  })();
-  document.addEventListener('DOMContentLoaded', function() {
-    window.dataLayer = window.dataLayer || [];
-    document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
-      el.addEventListener('click', function() {
-        var href = el.getAttribute('href');
-        window.dataLayer.push({ event: 'phone_call_click', event_category: 'conversion', event_label: href, value: 1 });
-        if(typeof gtag === 'function') {
-          gtag('event', 'phone_call_click', { 'event_category': 'conversion', 'event_label': href });
-        }
-      });
-    });
-    document.querySelectorAll('a[href^="sms:"]').forEach(function(el) {
-      el.addEventListener('click', function() {
-        var href = el.getAttribute('href');
-        window.dataLayer.push({ event: 'text_us_click', event_category: 'conversion', event_label: href, value: 1 });
-        if(typeof gtag === 'function') {
-          gtag('event', 'text_us_click', { 'event_category': 'conversion', 'event_label': href });
-        }
-      });
-    });
-    document.querySelectorAll('form').forEach(function(form) {
-      form.addEventListener('submit', function() {
-        window.dataLayer.push({ event: 'generate_lead', event_category: 'conversion', event_label: 'Appointment Form Submission', value: 1 });
-        if(typeof gtag === 'function') {
-          gtag('event', 'generate_lead', { 'event_category': 'conversion', 'event_label': 'Appointment Form Submission' });
-        }
-      });
-    });
-  });
-  </script>
+  <!-- GA4 fires via GTM-PCT6SLV8; conversion clicks & confirmed bookings tracked via /js/analytics-events.js -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -3489,7 +3445,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       document.getElementById('navLinks').classList.toggle('on');
     };
   </script>
-  <script src="/js/booking.js?v=8" type="module">
+  <script src="/js/booking.js?v=9" type="module">
   </script>
  
 <script>
@@ -3580,5 +3536,6 @@ function initReviewsCarousel() {
 }
 </script>
 
+<script defer src="/js/analytics-events.js"></script>
 </body>
 </html>

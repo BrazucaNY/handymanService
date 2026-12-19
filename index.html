@@ -4944,6 +4944,15 @@ document.addEventListener('submit', async function(e) {
   }
 
   if (success) {
+    if (typeof window.hhTrackEvent === 'function') {
+      window.hhTrackEvent('generate_lead', {
+        event_category: 'conversion',
+        event_label: 'Homepage Quote Form',
+        lead_type: 'quote_form',
+        value: 1,
+        currency: 'USD'
+      });
+    }
     form.innerHTML = '<div style="text-align:center;padding:45px 20px;color:#071828;"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" style="margin-bottom:16px;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg><h3 style="font-size:24px;font-weight:800;margin-bottom:12px;color:#071828;text-transform:uppercase;">Thank You! Your Request Has Been Sent.</h3><p style="font-size:16px;color:#374151;max-width:520px;margin:0 auto;line-height:1.6;">David will review your project details and contact you shortly at your provided phone number or email.</p></div>';
   } else {
     alert('Submission error. Please call or text (516) 350-0801 directly.');
@@ -5202,5 +5211,6 @@ document.addEventListener('submit', async function(e) {
     <a class="call" href="tel:+15163500801">Call (516) 350-0801</a>
     <a class="book" href="/book">Book Online</a>
   </div>
- </body>
+ <script defer src="/js/analytics-events.js"></script>
+</body>
 </html>

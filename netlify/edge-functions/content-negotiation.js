@@ -72,6 +72,11 @@ function htmlToCleanMarkdown(html, pageUrl) {
 export default async (request, context) => {
   const url = new URL(request.url);
 
+  // 301 redirect default Netlify subdomain to canonical www domain
+  if (url.hostname === "davidthehandyman.netlify.app") {
+    return Response.redirect(`https://www.herehandyman.com${url.pathname}${url.search}`, 301);
+  }
+
   // 301 redirect /index.html to / to eliminate canonical duplicate
   if (url.pathname === "/index.html") {
     return Response.redirect(new URL("/", request.url), 301);
